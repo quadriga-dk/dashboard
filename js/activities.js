@@ -13,24 +13,24 @@ async function loadJSON(filename) {
 // Project palette – matches styles.css tokens and charts.js PALETTE/BLOOM_COLORS
 // Does NOT use the category-number colors (those mean specific Bloom/competency things)
 const COMM_PALETTE = [
-  '#00305e',   // quadriga-main
-  '#638ecb',   // PALETTE.indigo
-  '#b1c9ef',   // PALETTE.indigoDark
+  '#769dd1',   // PALETTE.indigo
+  '#b1c9ef',   // PALETTE.indigo
   '#818bac',   // quadriga-main-45
   '#9fc796',   // green tone
   '#f5c998',   // yellow tone
-  '#c1d3e0',   // quadriga-main-web
+  '#9cb8de',   // quadriga-main-web
   '#8e83a5',   // muted purple
   '#8ebeca',   // soft teal
   '#e89f7f',   // warm orange
-  '#e57b7f',   // soft red
+  '#d9de9c',   // soft red
   '#abb0bc',   // default grey
   '#6d597a',   // deeper muted purple
   '#e7a9c0',   // soft pink (matches --card-bg-pink)
   '#c58a5a',   // amber / brown
-  '#77a88f',   // deeper green (matches --card-bg-green)
-  '#5fa8b8',   // deeper teal / cyan
+  '#9cd9de',   // deeper green (matches --card-bg-green)
+  '#a19cde',   // deeper teal / cyan
   '#5b6b8c',   // slate blue
+  '#d8de9c',   // soft muted light blue (lightest, closes the palette softly)
 ];
 
 // ── KPI counter-up ────────────────────────────────────────────────────────────
@@ -178,7 +178,7 @@ async function initActivities() {
     // Beitragsformat (Register N) – horizontal bar
     const beitragFormatCounts = stats.byFormat[SECTION_BEITRAEGE];
     const beitragFormatEntries = Object.entries(beitragFormatCounts).sort((a, b) => b[1] - a[1]);
-    renderHBar('chart-veranstal-format', beitragFormatEntries.map(e => e[0]), beitragFormatEntries.map(e => e[1]), '#638ecb'); // indigo
+    renderHBar('chart-veranstal-format', beitragFormatEntries.map(e => e[0]), beitragFormatEntries.map(e => e[1]), '#e89f7f'); // warm orange
 
     // Veranstaltungstyp (Register M) – donut  (height matches the adjacent bar)
     const beitragTypCounts = stats.byEventType[SECTION_BEITRAEGE];
@@ -191,7 +191,7 @@ async function initActivities() {
     // Beitragsformat (Register N) – horizontal bar
     const eigenFormatCounts = stats.byFormat[SECTION_EIGENE];
     const eigenFormatEntries = Object.entries(eigenFormatCounts).sort((a, b) => b[1] - a[1]);
-    renderHBar('chart-eigene-format', eigenFormatEntries.map(e => e[0]), eigenFormatEntries.map(e => e[1]), '#638ecb'); // indigo
+    renderHBar('chart-eigene-format', eigenFormatEntries.map(e => e[0]), eigenFormatEntries.map(e => e[1]), '#9fc796'); // green
 
     // Veranstaltungstyp (Register M) – donut (height matches the adjacent bar)
     const eigenTypCounts = stats.byEventType[SECTION_EIGENE];
