@@ -17,14 +17,11 @@ import {
   renderBloomPerCaseChart,
   renderBloomGlobalChart,
   renderCompetencyChart,
-  renderDataFlowChart,
-  renderTeilnahmenCharts
+  renderDataFlowChart
 } from "./charts.js?v=2";
 import { 
-  renderNutzung,
   renderRecommendations,
-  renderTypeGroupCards,
-  renderTeilnahmenRegion
+  renderTypeGroupCards
 } from "./dashboard-widgets.js?v=2";
 
 /**
@@ -158,21 +155,7 @@ async function init() {
     const groupSummaries = buildTypeGroupSummaries(caseStudies);
     renderTypeGroupCards(groupSummaries);
 
-    await renderNutzung();
     await renderRecommendations();
-
-    let teilnahmenData = null;
-    try {
-      const res = await fetch("data/Teilnahmen_an_Lernangeboten.json?v=" + new Date().getTime());
-      if (res.ok) teilnahmenData = await res.json();
-    } catch (err) {
-      console.warn("Could not fetch Teilnahmen_an_Lernangeboten.json", err);
-    }
-
-    if (teilnahmenData) {
-      renderTeilnahmenCharts(teilnahmenData);
-      renderTeilnahmenRegion(teilnahmenData);
-    }
 
     loadingEl.classList.add("d-none");
   } catch (err) {

@@ -1,0 +1,128 @@
+{
+  "_help": {
+    "source": "Derived from the 'Register' tab of QUADRIGA_Aktivitätenregister.xlsx by build_json.py.",
+    "section": "Dashboard bucket of each row. Computed like columns AD/AE: rows with Status='durchgeführt', no 'Teil von (ID)', and Ausrichtung in {Eigene Veranstaltung, Ko-Organisation, Beitrag auf Veranstaltung Dritter} are kept; Ausrichtung 'Beitrag auf Veranstaltung Dritter'→'Beiträge auf Veranstaltungen Dritter', else→'Eigene Veranstaltungen'.",
+    "fields": [
+      "total / bySection / byYear / byStatus",
+      "byEventType / byFormat: count per column, one object per section",
+      "veranstalter / kooperationspartner: UNIQUE-sorted lists feeding tag clouds",
+      "totalParticipants: sum of 'Teilnehmende (n)'"
+    ]
+  },
+  "total": 100,
+  "bySection": {
+    "Eigene Veranstaltungen": 25,
+    "Beiträge auf Veranstaltungen Dritter": 75
+  },
+  "byYear": {
+    "2024": 35,
+    "2025": 39,
+    "2026": 26
+  },
+  "byStatus": {
+    "durchgeführt": 100
+  },
+  "byEventType": {
+    "Eigene Veranstaltungen": {
+      "Workshop": 10,
+      "Kolloquium/Vortragsreihe": 1,
+      "Symposium": 1,
+      "Festival/Messe": 2,
+      "Online-Format": 2,
+      "Konferenz/Tagung": 3,
+      "Hackathon": 4,
+      "BarCamp": 1,
+      "Medium (Podcast/Bericht)": 1
+    },
+    "Beiträge auf Veranstaltungen Dritter": {
+      "Konferenz/Tagung": 46,
+      "Netzwerk-/Gremientreffen": 6,
+      "Kolloquium/Vortragsreihe": 6,
+      "Festival/Messe": 3,
+      "Workshop": 7,
+      "Sonstiges": 1,
+      "Medium (Podcast/Bericht)": 1,
+      "Lehrveranstaltung": 3,
+      "Hackathon": 1,
+      "Podiumsveranstaltung": 1
+    }
+  },
+  "byFormat": {
+    "Eigene Veranstaltungen": {
+      "Vortrag": 1,
+      "Organisation": 19,
+      "Infostand": 1,
+      "Panel/Moderation": 1,
+      "Beratung": 2,
+      "Medienbeitrag": 1
+    },
+    "Beiträge auf Veranstaltungen Dritter": {
+      "Poster": 12,
+      "Vortrag": 41,
+      "Präsentation mit Demo": 2,
+      "Infostand": 3,
+      "Panel/Moderation": 4,
+      "Medienbeitrag": 1,
+      "Workshop": 8,
+      "Paper": 1,
+      "Lehreinsatz": 3
+    }
+  },
+  "veranstalter": [
+    "BID",
+    "BIFOLD",
+    "BMBF-Forschungsgruppe DAVIF",
+    "Base4NFDI",
+    "Behörden Spiegel",
+    "CoRDI",
+    "DHd",
+    "DaDiSC",
+    "DiTraRe",
+    "Filmuniversität Babelsberg",
+    "Fraunhofer FOKUS",
+    "Freie Universität Berlin",
+    "GGK/GCSC Gießen",
+    "GI",
+    "GfM",
+    "HI",
+    "Hochschule Darmstadt (h_da)",
+    "IBI (HU Berlin)",
+    "IZ D2M (HU Berlin)",
+    "JPCOAR",
+    "MWFK Brandenburg",
+    "Media Research Center Babelsberg",
+    "NECS",
+    "NEGZ",
+    "NFDI4DataScience",
+    "Netzwerk FDM Berlin-Brandenburg",
+    "Open Access Berlin-Brandenburg",
+    "Open Science Conference",
+    "Open-Access-Tage",
+    "Philipps-Universität Marburg (DiCi-Hub)",
+    "RDA Deutschland",
+    "Smart Country Convention",
+    "Text+",
+    "U Bremen Research Alliance",
+    "Universität Potsdam",
+    "ZDT Brandenburg"
+  ],
+  "kooperationspartner": [
+    "AI Skills",
+    "DALIA",
+    "DKZ.2R",
+    "Datenkompetenzzentren (gesamt)",
+    "DiscoRSE",
+    "Externe Podiumsgäste Auftaktsymposium",
+    "GI",
+    "HERMES",
+    "NFDI e. V.",
+    "NFDI-BB",
+    "NFDI4DataScience",
+    "NFDIxCS",
+    "VolkswagenStiftung",
+    "Weizenbaum-Institut",
+    "ZB MED",
+    "ZeM"
+  ],
+  "totalParticipants": 91
+}

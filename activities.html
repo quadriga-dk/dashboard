@@ -4,11 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Veranstaltungen, Beiträge und Publikationen</title>
+  <title>Aktivitäten in Wissenschaft und Öffentlichkeit</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="css/styles.css?v=2">
+  <link rel="stylesheet" href="css/styles.css?v=3">
 
 </head>
 
@@ -21,9 +21,10 @@
     <!-- Page header -->
     <div class="d-flex flex-wrap justify-content-between align-items-end mb-4">
       <div>
-        <h2 class="mb-1 fw-bold">Veranstaltungen, Beiträge und Publikationen</h2>
+        <h2 class="mb-1 fw-bold">Aktivitäten in Wissenschaft und Öffentlichkeit</h2>
         <p class="text-secondary mb-0 small">
-          Externe Veranstaltungen, Beiträge und Publikationen des QUADRIGA-Projekts.
+          Beiträge auf Veranstaltungen Dritter und eigene Veranstaltungen des QUADRIGA-Projekts
+          (Register, QUADRIGA_Aktivitätenregister.xlsx).
         </p>
       </div>
     </div>
@@ -41,7 +42,7 @@
           <div class="kpi-card kpi-card-blue h-100">
             <div class="kpi-card-body">
               <div>
-                <div class="kpi-title">Eigene Beiträge (extern)</div>
+                <div class="kpi-title">Beiträge auf Veranstaltungen Dritter</div>
                 <div class="kpi-value" id="kpi-beitraege">–</div>
               </div>
             </div>
@@ -52,8 +53,19 @@
           <div class="kpi-card kpi-card-blue h-100">
             <div class="kpi-card-body">
               <div>
-                <div class="kpi-title">Externe Veranstaltungen</div>
+                <div class="kpi-title">Eigene Veranstaltungen (inkl. Ko-Organisation)</div>
                 <div class="kpi-value" id="kpi-veranstaltungen">–</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="kpi-card kpi-card-blue h-100">
+            <div class="kpi-card-body">
+              <div>
+                <div class="kpi-title">Teilnehmende (gesamt)</div>
+                <div class="kpi-value" id="kpi-teilnehmende">–</div>
               </div>
             </div>
           </div>
@@ -70,54 +82,48 @@
           </div>
         </div>
 
-        <div class="col">
-          <div class="kpi-card kpi-card-blue h-100">
-            <div class="kpi-card-body">
-              <div>
-                <div class="kpi-title">Public Outreach</div>
-                <div class="kpi-value text-muted" id="kpi-public-outreach" style="font-size: 1.2rem;">[Demo Text]</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
-    <!-- Durchgeführte externe Veranstaltungen                                  -->
+    <!-- Beiträge auf Veranstaltungen Dritter                                   -->
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
     <section class="mb-5">
       <div class="section-header">
-        <h5>Durchgeführte externe Veranstaltungen</h5>
+        <h5>Beiträge auf Veranstaltungen Dritter</h5>
       </div>
+      <p class="text-secondary small mb-3">
+        QUADRIGA-Beiträge (Vorträge, Poster, Podiumsbeiträge, …) auf Veranstaltungen, die von Anderen organisiert wurden.
+      </p>
 
       <div class="row g-3">
 
-        <!-- Typ der Veranstaltung – donut -->
-        <div class="col-lg-5">
+        <!-- Veranstaltungstyp – donut -->
+        <div class="col-lg-6">
           <div class="card shadow-sm h-100">
             <div class="card-body d-flex flex-column">
-              <div class="chart-label mb-3">Typ der Veranstaltung</div>
+              <div class="chart-label mb-3">Veranstaltungstyp (Register M)</div>
               <div id="chart-veranstal-typ" class="d-flex flex-column justify-content-center flex-grow-1"></div>
             </div>
           </div>
         </div>
 
-        <!-- Timeline + Partner -->
-        <div class="col-lg-7">
+        <!-- Beitragsformat – horizontal bar -->
+        <div class="col-lg-6">
           <div class="card shadow-sm h-100">
             <div class="card-body">
-              <div class="mb-4 pb-3 border-bottom">
-                <div class="chart-label">Public Outreach</div>
-                <div class="text-muted small py-4 text-center bg-light rounded d-flex align-items-center justify-content-center" style="min-height: 140px;">
-                  <em>[Demo text: Data for Public Outreach will be displayed here as a stacked bar chart.]</em>
-                </div>
-              </div>
-              <div>
-                <div class="chart-label">Externe Partner</div>
-                <div id="tags-externe-partner" class="d-flex flex-wrap"></div>
-              </div>
+              <div class="chart-label">Beitragsformat (Register N)</div>
+              <div id="chart-veranstal-format"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Veranstalter -->
+        <div class="col-12">
+          <div class="card shadow-sm h-100">
+            <div class="card-body d-flex flex-column">
+              <div class="chart-label mb-3">Veranstalter (normiert) (Register I)</div>
+              <div id="tags-veranstalter" class="d-flex flex-wrap flex-grow-1"></div>
             </div>
           </div>
         </div>
@@ -126,33 +132,44 @@
     </section>
 
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
-    <!-- Eigene Beiträge extern                                                 -->
+    <!-- Eigene Veranstaltungen (inkl. Ko-Organisation)                         -->
     <!-- ═══════════════════════════════════════════════════════════════════════ -->
     <section class="mb-5">
       <div class="section-header">
-        <h5>Eigene Beiträge (extern)</h5>
+        <h5>Eigene Veranstaltungen (inkl. Ko-Organisation)</h5>
       </div>
+      <p class="text-secondary small mb-3">
+        Von QUADRIGA selbst organisierte Veranstaltungen sowie solche, die gemeinsam mit Partnern ko-organisiert wurden.
+      </p>
 
       <div class="row g-3">
 
-        <!-- Art des Beitrags – horizontal bar -->
+        <!-- Veranstaltungstyp – donut -->
         <div class="col-lg-6">
           <div class="card shadow-sm h-100">
-            <div class="card-body">
-              <div class="chart-label">Art des Beitrags</div>
-              <div id="chart-beitraege-art"></div>
+            <div class="card-body d-flex flex-column">
+              <div class="chart-label mb-3">Veranstaltungstyp (Register M)</div>
+              <div id="chart-eigene-typ" class="d-flex flex-column justify-content-center flex-grow-1"></div>
             </div>
           </div>
         </div>
 
-        <!-- Organisationen -->
+        <!-- Beitragsformat – horizontal bar -->
         <div class="col-lg-6">
           <div class="card shadow-sm h-100">
             <div class="card-body">
-              <div>
-                <div class="chart-label mb-3">Veranstaltende Organisationen</div>
-                <div id="tags-org" class="d-flex flex-wrap mt-2"></div>
-              </div>
+              <div class="chart-label">Beitragsformat (Register N)</div>
+              <div id="chart-eigene-format"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kooperationspartner -->
+        <div class="col-12">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <div class="chart-label mb-3">Kooperationspartner (normiert) (Register K)</div>
+              <div id="tags-kooperationspartner" class="d-flex flex-wrap"></div>
             </div>
           </div>
         </div>
@@ -170,11 +187,11 @@
 
       <div class="row g-3">
 
-        <!-- Art der Publikation – donut -->
+        <!-- Publikationstyp – donut -->
         <div class="col-lg-5">
           <div class="card shadow-sm h-100">
             <div class="card-body d-flex flex-column">
-              <div class="chart-label mb-3">Art der Publikation</div>
+              <div class="chart-label mb-3">Publikationstyp</div>
               <div id="chart-pub-typ" class="d-flex flex-column justify-content-center flex-grow-1"></div>
             </div>
           </div>
@@ -184,7 +201,7 @@
         <div class="col-lg-7">
           <div class="card shadow-sm h-100">
             <div class="card-body">
-              <div class="chart-label">Publikationen nach Jahr &amp; Typ</div>
+              <div class="chart-label">Publikationen nach Jahr &amp; Kategorie</div>
               <div id="chart-pub-year"></div>
             </div>
           </div>
@@ -200,7 +217,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.51.0/dist/apexcharts.min.js"></script>
   <script src="js/layout.js"></script>
-  <script src="js/community.js"></script>
+  <script src="js/activities.js"></script>
 
 </body>
 
