@@ -1,6 +1,6 @@
 {
   "tabelle-01": {
-    "wordCount": 32046,
+    "wordCount": 32033,
     "openIssues": 1,
     "chapterCounts": [
       {
@@ -145,7 +145,7 @@
       },
       {
         "chapter": "Markdown/8_Zusammenfassung",
-        "words": 362
+        "words": 349
       },
       {
         "chapter": "Markdown/9_Abschluss",
@@ -178,8 +178,8 @@
     ]
   },
   "tabelle-02": {
-    "wordCount": 25882,
-    "openIssues": 2,
+    "wordCount": 25894,
+    "openIssues": 1,
     "chapterCounts": [
       {
         "chapter": "Titelseite",
@@ -219,7 +219,7 @@
       },
       {
         "chapter": "semantic_web/Semantic_Web_Assessment",
-        "words": 2666
+        "words": 2678
       },
       {
         "chapter": "dcat_ap/DCAT_AP_Metadatenstandard",
@@ -328,12 +328,12 @@
     ]
   },
   "tabelle-03": {
-    "wordCount": 28599,
-    "openIssues": 4,
+    "wordCount": 28688,
+    "openIssues": 1,
     "chapterCounts": [
       {
         "chapter": "intro",
-        "words": 684
+        "words": 697
       },
       {
         "chapter": "1_einstieg/1.0_einleitung",
@@ -413,19 +413,19 @@
       },
       {
         "chapter": "5_dashboard/5.1_datenvisualisierung-grundlagen",
-        "words": 1056
+        "words": 1080
       },
       {
         "chapter": "5_dashboard/5.2_übung-startseite",
-        "words": 1257
+        "words": 1268
       },
       {
         "chapter": "5_dashboard/5.3_übung-karte",
-        "words": 2266
+        "words": 2270
       },
       {
         "chapter": "5_dashboard/5.4_übung-bewässerungsanalyse",
-        "words": 2732
+        "words": 2736
       },
       {
         "chapter": "5_dashboard/5.5_übung-zeitverlauf",
@@ -433,11 +433,11 @@
       },
       {
         "chapter": "5_dashboard/5.6_übung-baumstatistik",
-        "words": 3836
+        "words": 3824
       },
       {
         "chapter": "5_dashboard/5.7_resumee",
-        "words": 240
+        "words": 260
       },
       {
         "chapter": "5_dashboard/5.8_assessment",
@@ -445,7 +445,7 @@
       },
       {
         "chapter": "Zusammenfassung",
-        "words": 656
+        "words": 657
       },
       {
         "chapter": "7_abschluss/7.0_einleitung",
@@ -457,7 +457,7 @@
       },
       {
         "chapter": "7_abschluss/7.2_literaturverzeichnis",
-        "words": 73
+        "words": 77
       },
       {
         "chapter": "7_abschluss/7.3.1_materials",
@@ -465,7 +465,7 @@
       },
       {
         "chapter": "7_abschluss/7.3_authors",
-        "words": 265
+        "words": 285
       },
       {
         "chapter": "7_abschluss/7.4_quadriga",
@@ -478,12 +478,12 @@
     ]
   },
   "tabelle-04": {
-    "wordCount": 20560,
-    "openIssues": 4,
+    "wordCount": 16657,
+    "openIssues": 0,
     "chapterCounts": [
       {
         "chapter": "Titelseite",
-        "words": 550
+        "words": 581
       },
       {
         "chapter": "Kapitel1_Einstieg/einleitung",
@@ -491,83 +491,87 @@
       },
       {
         "chapter": "Kapitel1_Einstieg/lernziele",
-        "words": 201
+        "words": 189
       },
       {
         "chapter": "Kapitel1_Einstieg/technische_voraussetzungen",
-        "words": 180
+        "words": 191
       },
       {
         "chapter": "Kapitel1_Einstieg/nachträglich-publizieren",
-        "words": 690
+        "words": 763
       },
       {
-        "chapter": "Kapitel2_Einarbeiten/einleitung",
-        "words": 314
+        "chapter": "Kapitel2_Planung/einleitung",
+        "words": 300
       },
       {
-        "chapter": "Kapitel2_Einarbeiten/einordnung",
-        "words": 530
+        "chapter": "Kapitel2_Planung/einordnung",
+        "words": 565
       },
       {
-        "chapter": "Kapitel2_Einarbeiten/qualitätsprüfung",
-        "words": 1963
+        "chapter": "Kapitel2_Planung/qualitätsprüfung",
+        "words": 727
       },
       {
-        "chapter": "Kapitel2_Einarbeiten/vorgaben",
-        "words": 1631
+        "chapter": "Kapitel2_Planung/vorgaben",
+        "words": 1358
       },
       {
-        "chapter": "Kapitel2_Einarbeiten/resumee",
-        "words": 252
+        "chapter": "Kapitel2_Planung/resumee",
+        "words": 247
       },
       {
-        "chapter": "Kapitel2_Einarbeiten/assessment",
-        "words": 2824
+        "chapter": "Kapitel2_Planung/assessment",
+        "words": 1936
       },
       {
         "chapter": "Kapitel3_Datenmanagement/einleitung",
-        "words": 252
+        "words": 253
       },
       {
         "chapter": "Kapitel3_Datenmanagement/organisation",
-        "words": 1089
+        "words": 1386
       },
       {
         "chapter": "Kapitel3_Datenmanagement/erschliessung",
-        "words": 747
+        "words": 425
       },
       {
         "chapter": "Kapitel3_Datenmanagement/resumee",
-        "words": 200
+        "words": 221
       },
       {
         "chapter": "Kapitel3_Datenmanagement/assessment",
-        "words": 2102
+        "words": 1520
       },
       {
         "chapter": "Kapitel4_Publikation/einleitung",
-        "words": 259
+        "words": 251
       },
       {
         "chapter": "Kapitel4_Publikation/aufbewahrung",
-        "words": 2289
+        "words": 739
       },
       {
         "chapter": "Kapitel4_Publikation/publikation",
-        "words": 884
+        "words": 999
       },
       {
         "chapter": "Kapitel4_Publikation/kommunikation",
-        "words": 459
+        "words": 458
       },
       {
         "chapter": "Kapitel4_Publikation/resumee",
-        "words": 41
+        "words": 224
       },
       {
         "chapter": "Kapitel4_Publikation/assessment",
-        "words": 2461
+        "words": 2068
+      },
+      {
+        "chapter": "Zusammenfassung",
+        "words": 569
       },
       {
         "chapter": "Kapitel5_Abschluss/toc",
@@ -579,19 +583,19 @@
       },
       {
         "chapter": "Kapitel5_Abschluss/literaturverzeichnis",
-        "words": 63
+        "words": 61
       },
       {
         "chapter": "Kapitel5_Abschluss/materialien",
-        "words": 70
+        "words": 146
       },
       {
         "chapter": "Kapitel5_Abschluss/authors",
-        "words": 106
+        "words": 163
       },
       {
         "chapter": "Kapitel5_Abschluss/quadriga",
-        "words": 248
+        "words": 162
       },
       {
         "chapter": "Kapitel5_Abschluss/impressum",
@@ -600,12 +604,12 @@
     ]
   },
   "text-01": {
-    "wordCount": 45684,
-    "openIssues": 9,
+    "wordCount": 45726,
+    "openIssues": 10,
     "chapterCounts": [
       {
         "chapter": "front_page/intro",
-        "words": 440
+        "words": 446
       },
       {
         "chapter": "einstieg/einführung",
@@ -637,11 +641,11 @@
       },
       {
         "chapter": "research_question/research-question_assessment",
-        "words": 1035
+        "words": 1039
       },
       {
         "chapter": "corpus_collection/corpus-collection_intro",
-        "words": 272
+        "words": 278
       },
       {
         "chapter": "corpus_collection/corpus-collection_corpora-as-research-objects",
@@ -665,11 +669,11 @@
       },
       {
         "chapter": "corpus_collection/corpus-collection_assessment",
-        "words": 3063
+        "words": 3064
       },
       {
         "chapter": "ocr/ocr_intro",
-        "words": 176
+        "words": 182
       },
       {
         "chapter": "ocr/ocr",
@@ -689,7 +693,7 @@
       },
       {
         "chapter": "ocr/ocr-quality",
-        "words": 1118
+        "words": 1117
       },
       {
         "chapter": "ocr/ocr_ocr-quality",
@@ -701,7 +705,7 @@
       },
       {
         "chapter": "ocr/ocr_assessment",
-        "words": 3016
+        "words": 3018
       },
       {
         "chapter": "ocr_post_correction/post-correcting_intro",
@@ -713,11 +717,11 @@
       },
       {
         "chapter": "ocr_post_correction/post-correcting_correction",
-        "words": 1876
+        "words": 1878
       },
       {
         "chapter": "ocr_post_correction/post-correcting_llm",
-        "words": 822
+        "words": 823
       },
       {
         "chapter": "ocr_post_correction/post-correcting_summary",
@@ -725,11 +729,11 @@
       },
       {
         "chapter": "ocr_post_correction/post-correcting_assessment",
-        "words": 2762
+        "words": 2763
       },
       {
         "chapter": "corpus_processing/corpus-processing_intro",
-        "words": 203
+        "words": 209
       },
       {
         "chapter": "corpus_processing/corpus-processing_intro-to-nlp",
@@ -745,7 +749,7 @@
       },
       {
         "chapter": "corpus_processing/corpus-processing_assessment",
-        "words": 2776
+        "words": 2777
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_intro",
@@ -753,11 +757,11 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_analysis",
-        "words": 1739
+        "words": 1738
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_diachronic-analysis",
-        "words": 2182
+        "words": 2183
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_KWIC",
@@ -765,11 +769,11 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_resumee",
-        "words": 178
+        "words": 177
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_assessment",
-        "words": 5152
+        "words": 5154
       },
       {
         "chapter": "reflection/reflection_reflection",
@@ -789,7 +793,7 @@
       },
       {
         "chapter": "abschluss/literaturverzeichnis",
-        "words": 57
+        "words": 63
       },
       {
         "chapter": "abschluss/authors",
@@ -806,20 +810,20 @@
     ]
   },
   "text-02": {
-    "wordCount": 30865,
+    "wordCount": 31010,
     "openIssues": 34,
     "chapterCounts": [
       {
         "chapter": "front_page/intro",
-        "words": 385
+        "words": 419
       },
       {
-        "chapter": "präambel/einführung",
+        "chapter": "einstieg/einführung",
         "words": 80
       },
       {
         "chapter": "introduction/introduction_learning-outcomes",
-        "words": 145
+        "words": 378
       },
       {
         "chapter": "introduction/introduction_requirements",
@@ -827,7 +831,7 @@
       },
       {
         "chapter": "research_question/research-question_intro",
-        "words": 138
+        "words": 120
       },
       {
         "chapter": "research_question/research-question_research-question",
@@ -835,7 +839,7 @@
       },
       {
         "chapter": "research_question/research-question_operationalization",
-        "words": 750
+        "words": 751
       },
       {
         "chapter": "research_question/research-question_summary",
@@ -847,15 +851,15 @@
       },
       {
         "chapter": "corpus_collection/corpus-collection_intro",
-        "words": 234
+        "words": 220
       },
       {
         "chapter": "corpus_collection/corpus-collection_corpora-as-research-objects",
-        "words": 485
+        "words": 484
       },
       {
         "chapter": "corpus_collection/corpus-collection_metadata",
-        "words": 851
+        "words": 852
       },
       {
         "chapter": "corpus_collection/corpus-collection_building-our-corpus",
@@ -871,11 +875,11 @@
       },
       {
         "chapter": "html_intro/html-intro_intro",
-        "words": 205
+        "words": 174
       },
       {
         "chapter": "html_intro/html-intro_text_as_digital_objects",
-        "words": 835
+        "words": 834
       },
       {
         "chapter": "html_intro/html-intro_html-intro",
@@ -883,7 +887,7 @@
       },
       {
         "chapter": "html_intro/html-intro_structural-analysis",
-        "words": 1424
+        "words": 1426
       },
       {
         "chapter": "html_intro/html-intro_summary",
@@ -895,15 +899,15 @@
       },
       {
         "chapter": "scraping_intro/scraping_intro",
-        "words": 132
+        "words": 114
       },
       {
         "chapter": "scraping_intro/scraping_http-intro",
-        "words": 565
+        "words": 530
       },
       {
         "chapter": "scraping_intro/scraping_method-overview",
-        "words": 1339
+        "words": 1336
       },
       {
         "chapter": "scraping_intro/scraping_summary",
@@ -911,11 +915,11 @@
       },
       {
         "chapter": "scraping_intro/scraping_assessment",
-        "words": 1639
+        "words": 1637
       },
       {
         "chapter": "corpus_building/corpus-building_intro",
-        "words": 133
+        "words": 111
       },
       {
         "chapter": "corpus_building/corpus_building_mass_scraping_press-releases",
@@ -927,11 +931,11 @@
       },
       {
         "chapter": "corpus_building/corpus-building_assessment",
-        "words": 1843
+        "words": 1842
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_intro",
-        "words": 161
+        "words": 147
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_text_complexity",
@@ -947,7 +951,7 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_visualization",
-        "words": 1256
+        "words": 1252
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_resumee",
@@ -959,48 +963,48 @@
       },
       {
         "chapter": "reflection/reflection_reflection",
-        "words": 731
+        "words": 735
       },
       {
         "chapter": "reflection/reflection_outlook",
         "words": 244
       },
       {
-        "chapter": "epilog/toc",
+        "chapter": "abschluss/toc",
         "words": 13
       },
       {
-        "chapter": "epilog/fragen_feedback",
+        "chapter": "abschluss/fragen_feedback",
         "words": 39
       },
       {
-        "chapter": "epilog/bibliography",
-        "words": 29
+        "chapter": "abschluss/bibliography",
+        "words": 63
       },
       {
-        "chapter": "epilog/authors",
+        "chapter": "abschluss/authors",
         "words": 135
       },
       {
-        "chapter": "epilog/QUADRIGA",
+        "chapter": "abschluss/QUADRIGA",
         "words": 237
       },
       {
-        "chapter": "epilog/impressum",
+        "chapter": "abschluss/impressum",
         "words": 31
       }
     ]
   },
   "text-03": {
-    "wordCount": 48864,
-    "openIssues": 45,
+    "wordCount": 48672,
+    "openIssues": 48,
     "chapterCounts": [
       {
         "chapter": "front_page/intro",
-        "words": 372
+        "words": 404
       },
       {
-        "chapter": "introduction/einführung",
+        "chapter": "einstieg/einführung",
         "words": 8
       },
       {
@@ -1013,7 +1017,7 @@
       },
       {
         "chapter": "research_question/research-question_intro",
-        "words": 207
+        "words": 151
       },
       {
         "chapter": "research_question/research-question_research-question",
@@ -1029,11 +1033,11 @@
       },
       {
         "chapter": "research_question/research-question_assessment",
-        "words": 885
+        "words": 889
       },
       {
         "chapter": "corpus_collection/corpus-collection_intro",
-        "words": 376
+        "words": 291
       },
       {
         "chapter": "corpus_collection/corpus-collection_corpora-as-research-objects",
@@ -1041,11 +1045,11 @@
       },
       {
         "chapter": "corpus_collection/corpus-collection_text_as_digital_objects",
-        "words": 956
+        "words": 955
       },
       {
         "chapter": "corpus_collection/corpus-collection_metadata",
-        "words": 803
+        "words": 804
       },
       {
         "chapter": "corpus_collection/corpus-collection_choosing-our-corpus-based-on-metadata",
@@ -1061,19 +1065,19 @@
       },
       {
         "chapter": "corpus_collection/corpus-collection_assessment",
-        "words": 3839
+        "words": 3842
       },
       {
         "chapter": "corpus_processing/corpus-processing_intro",
-        "words": 221
+        "words": 174
       },
       {
         "chapter": "corpus_processing/corpus-processing_intro-to-nlp",
-        "words": 1644
+        "words": 1647
       },
       {
         "chapter": "corpus_processing/corpus-processing_nlp-annotation",
-        "words": 2838
+        "words": 2837
       },
       {
         "chapter": "corpus_processing/corpus-processing_resumee",
@@ -1085,7 +1089,7 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_intro",
-        "words": 371
+        "words": 291
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_analysis",
@@ -1097,7 +1101,7 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_ngrams-intro",
-        "words": 507
+        "words": 506
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_syntactic-ngrams-intro",
@@ -1105,7 +1109,7 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_syntactic-ngram",
-        "words": 6734
+        "words": 6735
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_resumee",
@@ -1113,34 +1117,34 @@
       },
       {
         "chapter": "corpus_analysis/corpus-analysis_assessment",
-        "words": 7633
+        "words": 7636
       },
       {
         "chapter": "reflection/reflection_reflection",
         "words": 1074
       },
       {
-        "chapter": "epilog/toc",
+        "chapter": "abschluss/toc",
         "words": 5
       },
       {
-        "chapter": "epilog/fragen_und_feedback",
+        "chapter": "abschluss/fragen_und_feedback",
         "words": 39
       },
       {
-        "chapter": "epilog/literaturverzeichnis",
-        "words": 29
+        "chapter": "abschluss/literaturverzeichnis",
+        "words": 61
       },
       {
-        "chapter": "epilog/authors",
+        "chapter": "abschluss/authors",
         "words": 135
       },
       {
-        "chapter": "epilog/quadriga",
+        "chapter": "abschluss/quadriga",
         "words": 237
       },
       {
-        "chapter": "epilog/impressum",
+        "chapter": "abschluss/impressum",
         "words": 31
       }
     ]
@@ -1150,12 +1154,12 @@
     "chapterCounts": []
   },
   "bild-01": {
-    "wordCount": 33950,
-    "openIssues": 12,
+    "wordCount": 33972,
+    "openIssues": 19,
     "chapterCounts": [
       {
         "chapter": "intro",
-        "words": 892
+        "words": 899
       },
       {
         "chapter": "Einstieg/toc",
@@ -1163,11 +1167,11 @@
       },
       {
         "chapter": "Einstieg/Lernziele",
-        "words": 463
+        "words": 464
       },
       {
         "chapter": "Einstieg/Technische Voraussetzungen.md",
-        "words": 557
+        "words": 558
       },
       {
         "chapter": "Kapitel_I/toc",
@@ -1179,7 +1183,7 @@
       },
       {
         "chapter": "Kapitel_I/weiterführende_Informationen",
-        "words": 950
+        "words": 947
       },
       {
         "chapter": "Kapitel_I/Empirische_Methoden",
@@ -1203,7 +1207,7 @@
       },
       {
         "chapter": "Kapitel_II/Aufgabe_A_UK-3",
-        "words": 852
+        "words": 851
       },
       {
         "chapter": "Kapitel_II/Aufgabe_A_UK-4",
@@ -1211,15 +1215,15 @@
       },
       {
         "chapter": "Kapitel_II/Assessment_A",
-        "words": 1378
+        "words": 1379
       },
       {
         "chapter": "Kapitel_II/toc_B",
-        "words": 179
+        "words": 180
       },
       {
         "chapter": "Kapitel_II/Aufgabe_B",
-        "words": 408
+        "words": 409
       },
       {
         "chapter": "Kapitel_II/Aufgabe_B_UK-1",
@@ -1227,7 +1231,7 @@
       },
       {
         "chapter": "Kapitel_II/Aufgabe_B_UK-2",
-        "words": 1512
+        "words": 1513
       },
       {
         "chapter": "Kapitel_II/Aufgabe_B_UK-3",
@@ -1251,7 +1255,7 @@
       },
       {
         "chapter": "Kapitel_II/Aufgabe_C_UK-2",
-        "words": 1174
+        "words": 1177
       },
       {
         "chapter": "Kapitel_II/Aufgabe_C_UK-3",
@@ -1259,11 +1263,11 @@
       },
       {
         "chapter": "Kapitel_II/Assessment_C",
-        "words": 1855
+        "words": 1853
       },
       {
         "chapter": "Kapitel_II/toc_D",
-        "words": 258
+        "words": 259
       },
       {
         "chapter": "Kapitel_II/Aufgabe_D",
@@ -1275,7 +1279,7 @@
       },
       {
         "chapter": "Kapitel_II/Aufgabe_D_UK-2",
-        "words": 1978
+        "words": 1979
       },
       {
         "chapter": "Kapitel_II/Aufgabe_D_UK-3",
@@ -1283,23 +1287,23 @@
       },
       {
         "chapter": "Kapitel_II/Assessment_D",
-        "words": 2240
+        "words": 2241
       },
       {
         "chapter": "Kapitel_II/toc_E",
-        "words": 162
+        "words": 163
       },
       {
         "chapter": "Kapitel_II/Aufgabe_E",
-        "words": 353
+        "words": 352
       },
       {
         "chapter": "Kapitel_II/Aufgabe_E_UK-1",
-        "words": 1020
+        "words": 1019
       },
       {
         "chapter": "Kapitel_II/Aufgabe_E_UK-2",
-        "words": 1299
+        "words": 1301
       },
       {
         "chapter": "Kapitel_II/Aufgabe_E_UK-3",
@@ -1315,7 +1319,7 @@
       },
       {
         "chapter": "Kapitel_III/Reflexion_Resümee",
-        "words": 622
+        "words": 623
       },
       {
         "chapter": "Kapitel_III/Ausblick",
@@ -1335,7 +1339,7 @@
       },
       {
         "chapter": "Abschluss/Bibliographie",
-        "words": 51
+        "words": 58
       },
       {
         "chapter": "Abschluss/Nachgenutzte_Materialien",
@@ -1356,12 +1360,12 @@
     ]
   },
   "bild-02": {
-    "wordCount": 50739,
-    "openIssues": 6,
+    "wordCount": 50752,
+    "openIssues": 2,
     "chapterCounts": [
       {
         "chapter": "intro",
-        "words": 733
+        "words": 740
       },
       {
         "chapter": "einstieg/toc.md",
@@ -1437,7 +1441,7 @@
       },
       {
         "chapter": "bereinigung/openRefine/1_einführung",
-        "words": 683
+        "words": 680
       },
       {
         "chapter": "bereinigung/openRefine/2_import",
@@ -1457,7 +1461,7 @@
       },
       {
         "chapter": "bereinigung/openRefine/5.1_jahre",
-        "words": 3656
+        "words": 3657
       },
       {
         "chapter": "bereinigung/openRefine/5.2_titel",
@@ -1465,11 +1469,11 @@
       },
       {
         "chapter": "bereinigung/openRefine/6_export",
-        "words": 426
+        "words": 427
       },
       {
         "chapter": "bereinigung/resumee_bereinigung",
-        "words": 313
+        "words": 315
       },
       {
         "chapter": "bereinigung/assessment_bereinigung",
@@ -1485,7 +1489,7 @@
       },
       {
         "chapter": "auswertung/datenvisualisierung",
-        "words": 7394
+        "words": 7393
       },
       {
         "chapter": "auswertung/resumee_auswertung",
@@ -1501,7 +1505,7 @@
       },
       {
         "chapter": "publikation/forschungsdaten",
-        "words": 1747
+        "words": 1746
       },
       {
         "chapter": "publikation/publikationsformen",
@@ -1533,7 +1537,7 @@
       },
       {
         "chapter": "abschluss/literaturverzeichnis",
-        "words": 58
+        "words": 65
       },
       {
         "chapter": "abschluss/authors",
@@ -1550,23 +1554,23 @@
     ]
   },
   "bild-03": {
-    "wordCount": 50652,
-    "openIssues": 5,
+    "wordCount": 50650,
+    "openIssues": 4,
     "chapterCounts": [
       {
         "chapter": "intro",
-        "words": 653
+        "words": 660
       },
       {
-        "chapter": "präambel/toc",
+        "chapter": "einstieg/toc",
         "words": 67
       },
       {
-        "chapter": "präambel/lernziele",
+        "chapter": "einstieg/lernziele",
         "words": 358
       },
       {
-        "chapter": "präambel/zielgruppe_voraussetzungen",
+        "chapter": "einstieg/zielgruppe_voraussetzungen",
         "words": 459
       },
       {
@@ -1583,11 +1587,11 @@
       },
       {
         "chapter": "02_forschungsdaten_fdm/forschungsdaten",
-        "words": 1173
+        "words": 1176
       },
       {
         "chapter": "02_forschungsdaten_fdm/erhebung_nachnutzung",
-        "words": 1224
+        "words": 1223
       },
       {
         "chapter": "02_forschungsdaten_fdm/forschungsdatenmanagement",
@@ -1607,11 +1611,11 @@
       },
       {
         "chapter": "03_metadaten/einführung_metadaten",
-        "words": 1687
+        "words": 1686
       },
       {
         "chapter": "03_metadaten/metadaten_filmwissenschaft",
-        "words": 975
+        "words": 973
       },
       {
         "chapter": "03_metadaten/diskriminierungssensible_metadaten",
@@ -1635,7 +1639,7 @@
       },
       {
         "chapter": "04_einführung_publikation/publikationswege_formate",
-        "words": 1520
+        "words": 1531
       },
       {
         "chapter": "04_einführung_publikation/ressourcen_entscheidungshilfen",
@@ -1655,11 +1659,11 @@
       },
       {
         "chapter": "05_aufbereitung_anreicherung/informationen_datenset",
-        "words": 761
+        "words": 760
       },
       {
         "chapter": "05_aufbereitung_anreicherung/moviebarcodes",
-        "words": 775
+        "words": 778
       },
       {
         "chapter": "05_aufbereitung_anreicherung/systematische_aufbereitung",
@@ -1667,7 +1671,7 @@
       },
       {
         "chapter": "05_aufbereitung_anreicherung/formatierung_anpassung",
-        "words": 1300
+        "words": 1302
       },
       {
         "chapter": "05_aufbereitung_anreicherung/konvertierung_export",
@@ -1675,7 +1679,7 @@
       },
       {
         "chapter": "05_aufbereitung_anreicherung/bereinigung_dokumentation",
-        "words": 1761
+        "words": 1759
       },
       {
         "chapter": "05_aufbereitung_anreicherung/diskriminierungssensible_überprüfung",
@@ -1695,15 +1699,15 @@
       },
       {
         "chapter": "06_publikation_repositorien/versionierung_lizenzierung",
-        "words": 2449
+        "words": 2447
       },
       {
         "chapter": "06_publikation_repositorien/kuratierung_organisation",
-        "words": 1717
+        "words": 1718
       },
       {
         "chapter": "06_publikation_repositorien/dateninfrastrukturen",
-        "words": 2184
+        "words": 2165
       },
       {
         "chapter": "06_publikation_repositorien/resümee_06",
@@ -1718,42 +1722,42 @@
         "words": 1194
       },
       {
-        "chapter": "epilog/toc",
+        "chapter": "abschluss/toc",
         "words": 5
       },
       {
-        "chapter": "epilog/fragen_und_feedback",
+        "chapter": "abschluss/fragen_und_feedback",
         "words": 72
       },
       {
-        "chapter": "epilog/literaturverzeichnis",
+        "chapter": "abschluss/literaturverzeichnis",
         "words": 30
       },
       {
-        "chapter": "epilog/nachgenutzte_materialien",
-        "words": 811
+        "chapter": "abschluss/nachgenutzte_materialien",
+        "words": 810
       },
       {
-        "chapter": "epilog/autor_innen",
+        "chapter": "abschluss/autor_innen",
         "words": 135
       },
       {
-        "chapter": "epilog/quadriga",
+        "chapter": "abschluss/quadriga",
         "words": 254
       },
       {
-        "chapter": "epilog/impressum",
+        "chapter": "abschluss/impressum",
         "words": 35
       }
     ]
   },
   "bild-04": {
-    "wordCount": 53768,
-    "openIssues": 8,
+    "wordCount": 57811,
+    "openIssues": 2,
     "chapterCounts": [
       {
         "chapter": "einleitung",
-        "words": 708
+        "words": 737
       },
       {
         "chapter": "einstieg/einleitung.md",
@@ -1765,35 +1769,39 @@
       },
       {
         "chapter": "einstieg/technische-voraussetzungen.md",
-        "words": 666
+        "words": 665
       },
       {
         "chapter": "einstieg/vorkenntnisse.md",
-        "words": 155
+        "words": 153
       },
       {
         "chapter": "filmanalyse/einleitung.md",
-        "words": 210
+        "words": 212
       },
       {
         "chapter": "filmanalyse/filmanalyse.md",
-        "words": 966
+        "words": 957
       },
       {
         "chapter": "filmanalyse/annotation.md",
-        "words": 1046
+        "words": 1047
       },
       {
         "chapter": "filmanalyse/quantitativ.md",
-        "words": 1769
+        "words": 1761
       },
       {
         "chapter": "filmanalyse/fragestellungen.md",
-        "words": 956
+        "words": 925
       },
       {
         "chapter": "filmanalyse/resumee_filmanalyse.md",
-        "words": 680
+        "words": 677
+      },
+      {
+        "chapter": "filmanalyse/assessment_filmanalyse.md",
+        "words": 1011
       },
       {
         "chapter": "vision/einleitung.md",
@@ -1805,107 +1813,123 @@
       },
       {
         "chapter": "vision/begriffe.md",
-        "words": 1539
+        "words": 1536
       },
       {
         "chapter": "vision/funktion.md",
-        "words": 962
+        "words": 925
       },
       {
         "chapter": "vision/einsatz.md",
-        "words": 2134
+        "words": 2113
       },
       {
         "chapter": "vision/grenzen.md",
-        "words": 928
+        "words": 870
       },
       {
         "chapter": "vision/resumee_vision.md",
-        "words": 747
+        "words": 746
+      },
+      {
+        "chapter": "vision/assessment_vision.md",
+        "words": 1118
       },
       {
         "chapter": "annotation/einleitung.md",
-        "words": 233
+        "words": 231
       },
       {
         "chapter": "annotation/intro.md",
-        "words": 1430
+        "words": 1319
       },
       {
         "chapter": "annotation/workflow.md",
-        "words": 1600
+        "words": 1612
       },
       {
         "chapter": "annotation/modelle.md",
-        "words": 681
+        "words": 684
       },
       {
         "chapter": "annotation/technik.md",
-        "words": 1827
+        "words": 1889
       },
       {
         "chapter": "annotation/einstellung_intro.md",
-        "words": 755
+        "words": 906
       },
       {
         "chapter": "annotation/einstellungen_notebook.ipynb",
-        "words": 5058
+        "words": 4086
       },
       {
         "chapter": "annotation/einstellung_datensichtung.md",
-        "words": 1519
+        "words": 1536
       },
       {
         "chapter": "annotation/figuren_intro.md",
-        "words": 1992
+        "words": 2274
       },
       {
         "chapter": "annotation/figuren_notebook.ipynb",
-        "words": 7885
+        "words": 6399
       },
       {
         "chapter": "annotation/figuren_datensichtung.md",
-        "words": 1852
+        "words": 2006
       },
       {
         "chapter": "annotation/resumee_annotation.md",
         "words": 365
       },
       {
+        "chapter": "annotation/assessment_annotation.md",
+        "words": 1643
+      },
+      {
         "chapter": "auswertung/einleitung.md",
-        "words": 224
+        "words": 206
       },
       {
         "chapter": "auswertung/grundlagen.md",
-        "words": 843
+        "words": 819
       },
       {
         "chapter": "auswertung/datenstruktur.md",
-        "words": 3
+        "words": 396
       },
       {
         "chapter": "auswertung/visualisierung_einstellungen.ipynb",
-        "words": 3915
+        "words": 3374
       },
       {
         "chapter": "auswertung/visualisierung_figuren.ipynb",
-        "words": 4928
+        "words": 4967
       },
       {
         "chapter": "auswertung/explorative_auswertung.md",
-        "words": 1902
+        "words": 2286
       },
       {
         "chapter": "auswertung/resumee_auswertung.md",
-        "words": 264
+        "words": 266
+      },
+      {
+        "chapter": "auswertung/assessment_auswertung.md",
+        "words": 1103
       },
       {
         "chapter": "reflexion-und-resümee/zusammenfassung.md",
-        "words": 1265
+        "words": 1269
+      },
+      {
+        "chapter": "reflexion-und-resümee/assessment_reflexion.md",
+        "words": 951
       },
       {
         "chapter": "abschluss/toc",
-        "words": 48
+        "words": 49
       },
       {
         "chapter": "abschluss/fragen-und-feedback",
@@ -1913,7 +1937,7 @@
       },
       {
         "chapter": "abschluss/literaturverzeichnis",
-        "words": 59
+        "words": 68
       },
       {
         "chapter": "abschluss/authors",
