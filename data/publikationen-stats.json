@@ -1,0 +1,155 @@
+{
+  "_help": {
+    "source": "Derived from the 'Publikationen' tab of QUADRIGA_Aktivitätenregister.xlsx by build_json.py.",
+    "kept": "Rows with 'Im Dashboard' == 'ja'.",
+    "fields": [
+      "total: number of rows kept for the dashboard.",
+      "byYear: count per Jahr (col B).",
+      "byType: count per Publikationstyp (col F). Feeds the publication-type donut.",
+      "byCategory: count per Kategorie (Dashboard) (col G, the main grouping).",
+      "byYearCategory: count per Kategorie x Jahr, {category: {year: count}}. Feeds the stacked bar.",
+      "byStatus: count per Status (col H).",
+      "verbundpartner / authors: UNIQUE-sorted lists."
+    ]
+  },
+  "total": 44,
+  "byYear": {
+    "2024": 10,
+    "2025": 27,
+    "2026": 7
+  },
+  "byType": {
+    "Poster": 8,
+    "Konzept": 2,
+    "Blogbeitrag": 4,
+    "Video": 2,
+    "Framework": 2,
+    "Konferenzbeitrag (Paper)": 9,
+    "Herausgeberschaft": 1,
+    "Workshop-Beschreibung": 2,
+    "Konferenzbeitrag (Abstract)": 1,
+    "OER": 4,
+    "Workshop-Material": 1,
+    "Template/Software": 1,
+    "Vortrag/Folien": 1,
+    "Software/Web": 1,
+    "Podcast": 3,
+    "Datensatz": 1
+  },
+  "byCategory": {
+    "Poster & Folien": 9,
+    "Konzepte & Frameworks": 4,
+    "Medien & Blog": 9,
+    "Fachpublikation": 13,
+    "OER & Software": 7,
+    "Daten": 1
+  },
+  "byYearCategory": {
+    "Poster & Folien": {
+      "2024": 2,
+      "2025": 5,
+      "2026": 2
+    },
+    "Konzepte & Frameworks": {
+      "2024": 3,
+      "2025": 1
+    },
+    "Medien & Blog": {
+      "2024": 3,
+      "2025": 5,
+      "2026": 1
+    },
+    "Fachpublikation": {
+      "2024": 1,
+      "2025": 10,
+      "2026": 2
+    },
+    "OER & Software": {
+      "2025": 6,
+      "2026": 1
+    },
+    "Daten": {
+      "2026": 1
+    }
+  },
+  "byStatus": {
+    "veröffentlicht": 44
+  },
+  "verbundpartner": [
+    "FHP",
+    "FOKUS",
+    "FU",
+    "GI",
+    "HU",
+    "TUB",
+    "UP"
+  ],
+  "authors": [
+    "Altenhöner, Reinhard",
+    "Andraschke, Udo",
+    "Bakels, Jan-Hendrik",
+    "Bernoth, Jan",
+    "Buchholz, Bettina",
+    "Büdenbender, Stefan",
+    "Castro, Leyla Jael",
+    "Chen, Zongxiong",
+    "Chlastak, Maria",
+    "Cremer, Fabian",
+    "Daikeler, Jessica",
+    "Dakruni, Sami",
+    "Demir, D.",
+    "Faust, Anna",
+    "Filiposka, Sonja",
+    "Fischer, Frank",
+    "Gieseke, Lena",
+    "Grotkopp, Matthias",
+    "Guo, Xuanchi",
+    "Hagener, Malte",
+    "Helling, Patrick",
+    "Hennig, Christine",
+    "Hiltmann, Torsten",
+    "Homaeipour, Sousan",
+    "Horstmann, Jan",
+    "Islam, Lamia",
+    "Janz, Alicia",
+    "Juty, Nick",
+    "Krupka, Daniel",
+    "Lindow, Stefan",
+    "Loist, Skadi",
+    "Lucke, Ulrike",
+    "Mandieva, Eliza",
+    "Meisner, Julia",
+    "Meisner-Dieffendahl, Julia",
+    "Mischke, Dennis",
+    "Möser, Robin",
+    "Neuroth, Heike",
+    "Petras, Vivien",
+    "Plomin, Jana",
+    "Ritz, Raphael",
+    "Rohe, Jonas",
+    "Samoilova, Evgenia",
+    "Schimmler, Sonja",
+    "Schmeling, Juliane",
+    "Schmunk, Stefan",
+    "Schnaitter, Hannes",
+    "Schneemann, Carsten",
+    "Schneider, Philipp",
+    "Schnitzer, Helena",
+    "Schulze, Anton",
+    "Seltmann, Melanie",
+    "Skorinkin, Daniil",
+    "Sluyter-Gäthje, Henny",
+    "Solanki, Dhwani",
+    "Steiner, Petra",
+    "Steyer, Timo",
+    "Söring, Sibylle",
+    "Trajković-Filipović, Stefan",
+    "Trilcke, Peer",
+    "Urbaum, Dorothee",
+    "Venkatesh, Suhasini",
+    "Voigt, Martin",
+    "Walter, Paul",
+    "Weimer, Lukas",
+    "Zhang, Yue"
+  ]
+}

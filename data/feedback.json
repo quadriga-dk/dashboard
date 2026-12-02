@@ -1,0 +1,172 @@
+[
+  {
+    "id": "Teilnehmer-101",
+    "activityId": null,
+    "event": null,
+    "caseStudyArea": "Text",
+    "round": null,
+    "caseStudy": "Text/Python",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-102",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Bewegtes Bild/OpenRefine",
+    "score": 5,
+    "comment": "Super hilfreich, Danke!"
+  },
+  {
+    "id": "Teilnehmer-103",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Bewegtes Bild/OpenRefine",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-104",
+    "activityId": null,
+    "event": null,
+    "caseStudyArea": "Text",
+    "round": null,
+    "caseStudy": "Text/Python",
+    "score": 1,
+    "comment": "für Bibliotheksarbeit zu fachspezifisch"
+  },
+  {
+    "id": "Teilnehmer-105",
+    "activityId": null,
+    "event": null,
+    "caseStudyArea": "Text",
+    "round": null,
+    "caseStudy": "Text/Python",
+    "score": 3,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-106",
+    "activityId": null,
+    "event": null,
+    "caseStudyArea": "Text",
+    "round": null,
+    "caseStudy": "Text/Python",
+    "score": 1,
+    "comment": "gerne größe schreiben. Tolle Projekt"
+  },
+  {
+    "id": "Teilnehmer-107",
+    "activityId": null,
+    "event": null,
+    "caseStudyArea": "Text",
+    "round": null,
+    "caseStudy": "Text/Python",
+    "score": 4,
+    "comment": "Als Angfängerin fehlte mir etwas grundverständnis für die Codes. Vielleicht könnte man noch anreißen, wie die Bibliotheken funtionieren, was genau Pandas macht"
+  },
+  {
+    "id": "Teilnehmer-108",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Bewegtes Bild/OpenRefine",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-109",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Bewegtes Bild/OpenRefine",
+    "score": 3,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-110",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Tabelle",
+    "round": 2,
+    "caseStudy": "Tabelle/SPARQL",
+    "score": 3,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-111",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Tabelle",
+    "round": 2,
+    "caseStudy": "Tabelle/SPARQL",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-112",
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
+    "caseStudyArea": "Tabelle",
+    "round": 2,
+    "caseStudy": "Tabelle/SPARQL",
+    "score": 2,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-113",
+    "activityId": "A-2026-022",
+    "event": "Workshop Erprobung Bild 3",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 3,
+    "caseStudy": "Bild 3 Umfrage",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-114",
+    "activityId": "A-2026-022",
+    "event": "Workshop Erprobung Bild 3",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 3,
+    "caseStudy": "Bild 3 Umfrage",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-115",
+    "activityId": "A-2026-022",
+    "event": "Workshop Erprobung Bild 3",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 3,
+    "caseStudy": "Bild 3 Umfrage",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-116",
+    "activityId": "A-2026-022",
+    "event": "Workshop Erprobung Bild 3",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 3,
+    "caseStudy": "Bild 3 Umfrage",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-117",
+    "activityId": "A-2026-022",
+    "event": "Workshop Erprobung Bild 3",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 3,
+    "caseStudy": "Bild 3 Umfrage",
+    "score": 5,
+    "comment": null
+  }
+]

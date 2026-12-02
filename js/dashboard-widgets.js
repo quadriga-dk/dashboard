@@ -4,44 +4,11 @@
  */
 
 /**
- * Fetches and renders the QUADRIGA OER usage statistics (Nutzung).
- */
-export async function renderNutzung() {
-  try {
-    const res = await fetch("data/Nutzung_der_QUADRIGA_OER.json?v=" + new Date().getTime());
-    if (!res.ok) return;
-    const data = await res.json();
-
-    let einbindungen = 0;
-    let uebernahmen = 0;
-    let anfragen = 0;
-
-    data.forEach(item => {
-      const art = item["Art der Nutzung"];
-      if (art === "Einbindungen in Lehrveranstaltungen") einbindungen++;
-      else if (art === "Uebernahmen durch andere Institutionen") uebernahmen++;
-      else if (art === "Anfragen zur Nachnutzung") anfragen++;
-    });
-
-    const kpiEinbindungen = document.getElementById("kpi-einbindungen");
-    const kpiUebernahmen = document.getElementById("kpi-uebernahmen");
-    const kpiAnfragen = document.getElementById("kpi-anfragen");
-
-    if (kpiEinbindungen) kpiEinbindungen.textContent = einbindungen;
-    if (kpiUebernahmen) kpiUebernahmen.textContent = uebernahmen;
-    if (kpiAnfragen) kpiAnfragen.textContent = anfragen;
-
-  } catch (err) {
-    console.warn("Could not fetch Nutzung_der_QUADRIGA_OER.json", err);
-  }
-}
-
-/**
  * Fetches and renders the user recommendation statistics and visualizes the score distribution.
  */
 export async function renderRecommendations() {
   try {
-    const res = await fetch("data/Weiterempfehlung_QUADRIGA_OER.json?v=" + new Date().getTime());
+    const res = await fetch("data/feedback.json?v=" + new Date().getTime());
     if (!res.ok) return;
     const data = await res.json();
 
@@ -50,7 +17,7 @@ export async function renderRecommendations() {
     let validCount = 0;
 
     data.forEach(item => {
-      const score = item["Empfehlungsscore (1–5)"];
+      const score = item["score"];
       if (score >= 1 && score <= 5) {
         counts[score]++;
         totalScore += score;
@@ -94,7 +61,7 @@ export async function renderRecommendations() {
       `;
     }
   } catch (err) {
-    console.warn("Could not fetch Weiterempfehlung_QUADRIGA_OER.json", err);
+    console.warn("Could not fetch feedback.json", err);
   }
 }
 
@@ -188,47 +155,6 @@ export function renderTypeGroupCards(summaries) {
       </div>`
     )
     .join("");
-}
-
-/**
- * Renders a list of regions (Bundesländer) and the participant count per region based on survey data.
- * @param {Array} data - Array of participation records containing region information.
- */
-export function renderTeilnahmenRegion(data) {
-  if (!Array.isArray(data)) return;
-
-  const total = data.length;
-  const regions = {};
-
-  data.forEach(item => {
-    const reg = item["Region der Institution (Bundesland)"];
-    if (reg) regions[reg] = (regions[reg] || 0) + 1;
-  });
-
-  const sortedRegions = Object.entries(regions).sort((a, b) => b[1] - a[1]);
-
-  const container = document.getElementById("teilnahmen-region-list");
-  if (!container) return;
-
-  container.innerHTML = "";
-
-  sortedRegions.forEach(r => {
-    const name = r[0];
-    const count = r[1];
-    const percentage = ((count / total) * 100).toFixed(1);
-
-    container.innerHTML += `
-      <div class="d-flex align-items-center justify-content-between p-2 rounded region-card">
-        <div>
-          <div class="fw-bold text-dark region-percent">${percentage}%</div>
-          <div class="text-secondary small fw-medium">${name}</div>
-        </div>
-        <div class="text-end">
-          <div class="badge rounded-pill text-dark region-count-badge">${count}</div>
-        </div>
-      </div>
-    `;
-  });
 }
 
 

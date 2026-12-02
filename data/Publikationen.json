@@ -1,298 +1,1170 @@
 [
-    {
-        "Titel der Publikation": "Vorstellung des Berlin-Brandenburgischen Datenkompetenzzentrums QUADRIGA für Digital Humanities, Verwaltungswissenschaften, Informatik und Informationswissenschaft",
-        "Art der Publikation": "videoRecording",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Schimmler, Sonja; Schneider, Philipp; Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/13889204"
-    },
-    {
-        "Titel der Publikation": "QUADRIGA Datenkompetenzframework 2.0",
-        "Art der Publikation": "dataset",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Petras, Vivien; Neuroth, Heike; Seltmann, Melanie; Schnaitter, Hannes; Walter, Paul",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/14760302"
-    },
-    {
-        "Titel der Publikation": "QUADRIGA Podiumsdiskussion über Datenkompetenz",
-        "Art der Publikation": "videoRecording",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Andraschke, Udo; Daikeler, Jessica; Hagener, Malte; Lucke, Ulrike; Petras, Vivien; Schimmler, Sonja; Schneider, Philipp; Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/13951240"
-    },
-    {
-        "Titel der Publikation": "QUADRIGA - Berlin-Brandenburgisches Datenkompetenzzentrum für Digital Humanities, Verwaltungswissenschaft, Informatik und Informationswissenschaft",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Buchholz, Bettina; Möser, Robin",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/records/14865004"
-    },
-    {
-        "Titel der Publikation": "From data to knowledge: OER-supported teaching of data literacy in administrative science",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Plomin, Jana; Walter, Paul; Schnaitter, Hannes; Schmeling, Juliane",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://dl.gi.de/handle/20.500.12116/47521"
-    },
-    {
-        "Titel der Publikation": "Framing Data Literacy. The Competence Centre for Data Literacy QUADRIGA. Poster",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie; Chlastak, Maria; Buchholz, Bettina; Lucke, Ulrike; Samoilova, Evgenia; Schimmler, Sonja",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/records/17129442"
-    },
-    {
-        "Titel der Publikation": "Framing Data Literacy. The Competence Centre for Data Literacy QUADRIGA",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie; Chlastak, Maria; Buchholz, Bettina; Lucke, Ulrike; Samoilova, Evgenia; Schimmler, Sonja",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.16813536"
-    },
-    {
-        "Titel der Publikation": "OA loves OER. Bedarfserhebung zu OER im Kontext Open Access",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/records/17129582"
-    },
-    {
-        "Titel der Publikation": "Datenkompetenzen stärken mit QUADRIGA",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.16025220"
-    },
-    {
-        "Titel der Publikation": "OERs Under Construction. Ein Workshop zu Gestaltung und Evaluierung von Open Educational Resources für die Digital Humanities",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Schneider, Philipp; Rohe, Jonas; Seltmann, Melanie; Trilcke, Peer; Faust, Anna; Büdenbender, Stefan; Urbaum, Dorothee; Schmunk, Stefan; Skorinkin, Daniil; Hiltmann, Torsten; Helling, Patrick; Giesberg, Kim Marielle; Kababgi, Daniel; Kip, Milan; Majka, Nicole; Thiessen, Laura",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14943184"
-    },
-    {
-        "Titel der Publikation": "Das QUADRIGA-Datenkompetenzframework als Basis für die Entwicklung von Lehr- und Lernressourcen",
-        "Art der Publikation": "journalArticle",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Neuroth, Heike; Petras, Vivien; Schnaitter, Hannes; Seltmann, Melanie; Walter, Paul",
-        "Bezug zur Fallstudie (optional)": "Verlag Werner Hülsbusch",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14925620"
-    },
-    {
-        "Titel der Publikation": "Datenkompetenzzentrum QUADRIGA – Forschungsgeleitete Bildungsangebote für Verwaltungsdaten",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Walter, Paul; Schneemann, Carsten; Neuroth, Heike; Plomin, Jana; Schmeling, Juliane",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/records/10678822"
-    },
-    {
-        "Titel der Publikation": "Basic services to the community – facilitating the application of basic services through interactive case study textbooks",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie; Samoilova, Evgenia; Schnaitter, Hannes; Schneider, Philipp; Chlastak, Maria; Lucke, Ulrike; Schimmler, Sonja",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/records/14842796"
-    },
-    {
-        "Titel der Publikation": "Forschungsgeleitete Vermittlung von Datenkompetenz: Mediendidaktische Aufbereitung von Fallstudien zu Bildungsangeboten",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Samoilova, Evgenia; Sluyter-Gäthje, Henny; Skorinkin, Daniil; Schnaitter, Hannes; Trilcke, Peer; Lucke, Ulrike",
-        "Bezug zur Fallstudie (optional)": "Gesellschaft für Informatik e.V.",
-        "DOI oder URL": null
-    },
-    {
-        "Titel der Publikation": "QUADRIGA Datenkompetenzframework V 3.3",
-        "Art der Publikation": "dataset",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Petras, Vivien; Neuroth, Heike; Seltmann, Melanie; Schnaitter, Hannes; Walter, Paul",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/15058057"
-    },
-    {
-        "Titel der Publikation": "Proceedings of the first Base4NFDI User Conference (UC4B2024)",
-        "Art der Publikation": "journalArticle",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Altenhöner, Reinhard; Ritz, Raphael; Schimmler, Sonja; Weimer, Lukas",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/14842796"
-    },
-    {
-        "Titel der Publikation": "OER Workshop",
-        "Art der Publikation": "computerProgram",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Schnaitter, Hannes; Islam, Lamia; Samoilova, Evgenia",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/15718702"
-    },
-    {
-        "Titel der Publikation": "QUADRIGA OERs: erstellen und gestalten mit Jupyter Book. QUADRIGA Open Educational Resources: Template",
-        "Art der Publikation": "computerProgram",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Schnaitter, Hannes; Samoilova, Evgenia; Islam, Lamia",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/15807293"
-    },
-    {
-        "Titel der Publikation": "Quantitative Analyse der Medienwellen der Spanischen Grippe (1918/19). Eine Fallstudie",
-        "Art der Publikation": "computerProgram",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Skorinkin, Daniil; Sluyter-Gäthje, Henny; Trilcke, Peer",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/15703503"
-    },
-    {
-        "Titel der Publikation": "DOI-Stories: Erfolgreich Daten Publizieren in den DH.",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2026,
-        "Disziplin des Publikationsorts (optional)": "Cremer, Fabian; Helling, Patrick; Horstmann, Jan; Seltmann, Melanie; Steyer, Timo; Söring, Sibylle",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/18702767"
-    },
-    {
-        "Titel der Publikation": "Community feedback on the QUADRIGA Data Literacy Framework",
-        "Art der Publikation": "presentation",
-        "Datum der Publikation": 2026,
-        "Disziplin des Publikationsorts (optional)": "Walter, Paul; Neuroth, Heike; Petras, Vivien; Schnaitter, Hannes; Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.18545204"
-    },
-    {
-        "Titel der Publikation": "Datenkompetenzen stärken mit QUADRIGA",
-        "Art der Publikation": "presentation",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.16025220"
-    },
-    {
-        "Titel der Publikation": "QUADRIGA-Fallstudien zur Datenkompetenz in den Humanities: Jupyter Books als \"scalable Open Educational Resources\"",
-        "Art der Publikation": "presentation",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Sluyter-Gäthje, Henny; Skorinkin, Daniil; Trilcke, Peer; Chlastak, Maria; Samoilova, Evgenia; Seltmann, Melanie; Reiter, Nils; Haider, Thomas; Kababgi, Daniel; Buschmeier, Hendrik; Helling, Patrick; Helling, Patrick; Giesberg, Kim Marielle; Kababgi, Daniel; Kip, Milan; Majka, Nicole; Thiessen, Laura",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14944528"
-    },
-    {
-        "Titel der Publikation": "Jana Plomin: Open Data trifft Open Learning – Mit OER zur Datenkompetenz in der Verwaltungswissenschaft",
-        "Art der Publikation": "blogPost",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Mandieva, Eliza; Plomin, Jana",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://izd2m.hu-berlin.de/blog/"
-    },
-    {
-        "Titel der Publikation": "Making it Last: Factors for the Long-Term Availability of Data Literacy Resources",
-        "Art der Publikation": "presentation",
-        "Datum der Publikation": 2026,
-        "Disziplin des Publikationsorts (optional)": "Trajković-Filipović, Stefan",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.18641199"
-    },
-    {
-        "Titel der Publikation": "Fallstudie I - Tabelle. Reproduzierbarkeit von Datenanalysen",
-        "Art der Publikation": "book",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Plomin, Jana; Schmeling, Juliane; Walter, Paul; Schulze, Anton",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/records/15703541"
-    },
-    {
-        "Titel der Publikation": "Research Data and Software Competencies Workshop 2025: Summary",
-        "Art der Publikation": "journalArticle",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Samoilova, Evgenia; Schimmler, Sonja",
-        "Bezug zur Fallstudie (optional)": "Gesellschaft für Informatik e.V.",
-        "DOI oder URL": "https://dl.gi.de/handle/20.500.12116/47535"
-    },
-    {
-        "Titel der Publikation": "A Jupyter Book Template for Research-Based Open Educational Resources in Data Literacy",
-        "Art der Publikation": "journalArticle",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Schnaitter, Hannes; Samoilova, Evgenia; Islam, Lamia",
-        "Bezug zur Fallstudie (optional)": "Gesellschaft für Informatik e.V.",
-        "DOI oder URL": "https://dl.gi.de/handle/20.500.12116/47544"
-    },
-    {
-        "Titel der Publikation": "Datenkompetenzerwerb mit OER: QUADRIGA — das Berlin-Brandenburgische Datenkompetenzzentrum für Digital Humanities, Verwaltungswissenschaften, Informatik und Informationswissenschaft",
-        "Art der Publikation": "journalArticle",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie; Petras, Vivien; Schnaitter, Hannes",
-        "Bezug zur Fallstudie (optional)": "Verlag Werner Hülsbusch",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14925618"
-    },
-    {
-        "Titel der Publikation": "From Research Data to Research Software Competencies: Results from a Workshop",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Bernoth, Jan; Buchholz, Bettina; Hennig, Christine; Janz, Alicia; Lucke, Ulrike; Samoilova, Evgenia; Schimmler, Sonja",
-        "Bezug zur Fallstudie (optional)": "Gesellschaft für Informatik e.V.",
-        "DOI oder URL": null
-    },
-    {
-        "Titel der Publikation": "QUADRIGA Datenkompetenzframework",
-        "Art der Publikation": "dataset",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Petras, Vivien; Neuroth, Heike; Seltmann, Melanie; Schnaitter, Hannes; Walter, Paul",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14747822"
-    },
-    {
-        "Titel der Publikation": "Reden über geistes- & sozialwissenschaftliche Datenkompetenz. Vom Auftakt des DKZ QUADRIGA",
-        "Art der Publikation": "blogPost",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://linguence.hypotheses.org/3120"
-    },
-    {
-        "Titel der Publikation": "Basic services to the community: facilitating the application of basic services through interactive case study textbooks",
-        "Art der Publikation": "presentation",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Seltmann, Melanie; Samoilova, Evgenia; Schnaitter, Hannes; Schneider, Philipp; Chlastak, Maria; Lucke, Ulrike; Schimmler, Sonja",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14644142"
-    },
-    {
-        "Titel der Publikation": "Konzept. QUADRIGA Curriculare Empfehlungen",
-        "Art der Publikation": "document",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Meisner-Dieffendahl, Julia; Plomin, Jana; Seltmann, Melanie; Schneider, Philipp",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14444151"
-    },
-    {
-        "Titel der Publikation": "QUADRIGA-Fallstudien zur Datenkompetenz in den Humanities: Jupyter Books als \"scalable Open Educational Resources\"",
-        "Art der Publikation": "conferencePaper",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Sluyter-Gäthje, Henny; Skorinkin, Daniil; Trilcke, Peer; Chlastak, Maria; Samoilova, Evgenia; Seltmann, Melanie; Helling, Patrick; Giesberg, Kim Marielle; Kababgi, Daniel; Kip, Milan; Majka, Nicole; Thiessen, Laura",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/doi/10.5281/zenodo.14942998"
-    },
-    {
-        "Titel der Publikation": "Umsetzungskonzept QUADRIGA: Berlin-Brandenburgisches Datenkompetenzzentrum für Digital Humanities, Verwaltungswissenschaft, Informatik und Informationswissenschaft",
-        "Art der Publikation": "journalArticle",
-        "Datum der Publikation": 2024,
-        "Disziplin des Publikationsorts (optional)": "Buchholz, Bettina; Lucke, Ulrike; Schimmler, Sonja; Bakels, Jan-Hendrik; Bernoth, Jan; Fischer, Frank; Gieseke, Lena; Grotkopp, Matthias; Hiltmann, Torsten; Krupka, Daniel; Loist, Skadi; Meisner, Julia; Mischke, Dennis; Möser, Robin; Neuroth, Heike; Petras, Vivien; Schmeling, Juliane; Söring, Sibylle; Trilcke, Peer",
-        "Bezug zur Fallstudie (optional)": "Zenodo",
-        "DOI oder URL": "https://zenodo.org/records/10805016"
-    },
-    {
-        "Titel der Publikation": "Fallstudienbasierte Open Education Resource (OER) zur quantitativen Analyse von Textdaten.",
-        "Art der Publikation": "blogPost",
-        "Datum der Publikation": 2025,
-        "Disziplin des Publikationsorts (optional)": "Mandieva, Eliza; Sluyter-Gäthje, Henny",
-        "Bezug zur Fallstudie (optional)": null,
-        "DOI oder URL": "https://www.izd2m.hu-berlin.de/blog-posts/2025/10/01/bp-Sluyter-Gaethje.html"
-    }
+  {
+    "id": "P-2024-01",
+    "year": 2024,
+    "month": 2,
+    "authors": [
+      "Walter, Paul",
+      "Schneemann, Carsten",
+      "Neuroth, Heike",
+      "Plomin, Jana",
+      "Schmeling, Juliane"
+    ],
+    "title": "Datenkompetenzzentrum QUADRIGA – Forschungsgeleitete Bildungsangebote für Verwaltungsdaten",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "RDA Deutschland Tagung 2024, Potsdam",
+    "doi": "10.5281/zenodo.10678822",
+    "url": "https://doi.org/10.5281/zenodo.10678822",
+    "activityId": "A-2024-001",
+    "event": "RDA Deutschland Tagung 2024",
+    "verbundPartner": [
+      "FHP",
+      "FOKUS"
+    ],
+    "zoteroKey": "walter2024b",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-02",
+    "year": 2024,
+    "month": 3,
+    "authors": [
+      "Buchholz, Bettina",
+      "Lucke, Ulrike",
+      "Schimmler, Sonja",
+      "Bakels, Jan-Hendrik",
+      "Bernoth, Jan",
+      "Fischer, Frank",
+      "Gieseke, Lena",
+      "Grotkopp, Matthias",
+      "Hiltmann, Torsten",
+      "Krupka, Daniel",
+      "Loist, Skadi",
+      "Meisner, Julia",
+      "Mischke, Dennis",
+      "Möser, Robin",
+      "Neuroth, Heike",
+      "Petras, Vivien",
+      "Schmeling, Juliane",
+      "Söring, Sibylle",
+      "Trilcke, Peer"
+    ],
+    "title": "Umsetzungskonzept QUADRIGA: Berlin-Brandenburgisches Datenkompetenzzentrum für Digital Humanities, Verwaltungswissenschaft, Informatik und Informationswissenschaft",
+    "type": "Konzept",
+    "category": "Konzepte & Frameworks",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.10805016",
+    "url": "https://doi.org/10.5281/zenodo.10805016",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "UP",
+      "FHP",
+      "FU",
+      "TUB",
+      "GI",
+      "HU"
+    ],
+    "zoteroKey": "buchholz2024",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-03",
+    "year": 2024,
+    "month": 7,
+    "authors": [
+      "Seltmann, Melanie"
+    ],
+    "title": "Reden über geistes- & sozialwissenschaftliche Datenkompetenz. Vom Auftakt des DKZ QUADRIGA",
+    "type": "Blogbeitrag",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Linguence (Blog)",
+    "doi": null,
+    "url": "https://linguence.hypotheses.org/3120",
+    "activityId": "A-2024-012",
+    "event": "QUADRIGA Auftakt-Symposium",
+    "verbundPartner": [
+      "HU"
+    ],
+    "zoteroKey": "seltmann2024",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-04",
+    "year": 2024,
+    "month": 10,
+    "authors": [
+      "Schimmler, Sonja",
+      "Schneider, Philipp",
+      "Seltmann, Melanie"
+    ],
+    "title": "Vorstellung des Berlin-Brandenburgischen Datenkompetenzzentrums QUADRIGA für Digital Humanities, Verwaltungswissenschaften, Informatik und Informationswissenschaft",
+    "type": "Video",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.13889204",
+    "url": "https://doi.org/10.5281/zenodo.13889204",
+    "activityId": "A-2024-012",
+    "event": "QUADRIGA Auftakt-Symposium",
+    "verbundPartner": [
+      "HU"
+    ],
+    "zoteroKey": "schimmler2024a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-05",
+    "year": 2024,
+    "month": 10,
+    "authors": [
+      "Andraschke, Udo",
+      "Daikeler, Jessica",
+      "Hagener, Malte",
+      "Lucke, Ulrike",
+      "Petras, Vivien",
+      "Schimmler, Sonja",
+      "Schneider, Philipp",
+      "Seltmann, Melanie"
+    ],
+    "title": "QUADRIGA Podiumsdiskussion über Datenkompetenz",
+    "type": "Video",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo (Auftaktsymposium 01.07.2024)",
+    "doi": "10.5281/zenodo.13951240",
+    "url": "https://doi.org/10.5281/zenodo.13951240",
+    "activityId": "A-2024-012",
+    "event": "QUADRIGA Auftakt-Symposium",
+    "verbundPartner": [
+      "UP",
+      "FHP",
+      "TUB",
+      "HU"
+    ],
+    "zoteroKey": "andraschke2024a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-06",
+    "year": 2024,
+    "month": 11,
+    "authors": [
+      "Petras, Vivien",
+      "Neuroth, Heike",
+      "Seltmann, Melanie",
+      "Schnaitter, Hannes",
+      "Walter, Paul"
+    ],
+    "title": "QUADRIGA Datenkompetenzframework 2.0",
+    "type": "Framework",
+    "category": "Konzepte & Frameworks",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.14760302",
+    "url": "https://doi.org/10.5281/zenodo.14760302",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "FHP",
+      "HU"
+    ],
+    "zoteroKey": "petras2024",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-07",
+    "year": 2024,
+    "month": 12,
+    "authors": [
+      "Meisner-Dieffendahl, Julia",
+      "Plomin, Jana",
+      "Seltmann, Melanie",
+      "Schneider, Philipp"
+    ],
+    "title": "Konzept. QUADRIGA Curriculare Empfehlungen",
+    "type": "Konzept",
+    "category": "Konzepte & Frameworks",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.14444151",
+    "url": "https://doi.org/10.5281/zenodo.14444151",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "FOKUS",
+      "GI",
+      "HU"
+    ],
+    "zoteroKey": "meisner-dieffendahl2024",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-08",
+    "year": 2024,
+    "month": 12,
+    "authors": [
+      "Buchholz, Bettina",
+      "Möser, Robin"
+    ],
+    "title": "QUADRIGA - Berlin-Brandenburgisches Datenkompetenzzentrum für Digital Humanities, Verwaltungswissenschaft, Informatik und Informationswissenschaft",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Themenwoche „Digitale Kompetenzen in der Wissenschaft“ (VolkswagenStiftung), Hannover",
+    "doi": "10.5281/zenodo.14865004",
+    "url": "https://doi.org/10.5281/zenodo.14865004",
+    "activityId": "A-2024-038",
+    "event": "VW-Workshop Kompetenzentwicklung im Umgang mit Forschungsdaten und -software",
+    "verbundPartner": [
+      "UP",
+      "FHP"
+    ],
+    "zoteroKey": "buchholz2024a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-09",
+    "year": 2024,
+    "month": null,
+    "authors": [
+      "Samoilova, Evgenia",
+      "Sluyter-Gäthje, Henny",
+      "Skorinkin, Daniil",
+      "Schnaitter, Hannes",
+      "Trilcke, Peer",
+      "Lucke, Ulrike"
+    ],
+    "title": "Forschungsgeleitete Vermittlung von Datenkompetenz: Mediendidaktische Aufbereitung von Fallstudien zu Bildungsangeboten",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "INFORMATIK 2024 (GI), S. 2153–2166",
+    "doi": "10.18420/inf2024_187",
+    "url": "https://doi.org/10.18420/inf2024_187",
+    "activityId": "A-2024-018",
+    "event": "Hochschule 2034",
+    "verbundPartner": [
+      "UP",
+      "HU"
+    ],
+    "zoteroKey": "samoilova2024",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2024-10",
+    "year": 2024,
+    "month": null,
+    "authors": [
+      "Buchholz, Bettina",
+      "Möser, Robin",
+      "Lindow, Stefan"
+    ],
+    "title": "KI-Weiterbildung an der Potsdam Graduate School",
+    "type": null,
+    "category": null,
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": null,
+    "doi": null,
+    "url": null,
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-01",
+    "year": 2025,
+    "month": 1,
+    "authors": [
+      "Seltmann, Melanie",
+      "Samoilova, Evgenia",
+      "Schnaitter, Hannes",
+      "Schneider, Philipp",
+      "Chlastak, Maria",
+      "Lucke, Ulrike",
+      "Schimmler, Sonja"
+    ],
+    "title": "Basic services to the community: facilitating the application of basic services through interactive case study textbooks",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "Base4NFDI User Conference 2024, Berlin",
+    "doi": "10.5281/zenodo.14644142",
+    "url": "https://doi.org/10.5281/zenodo.14644142",
+    "activityId": "A-2024-034",
+    "event": "Base4NFDI User Conference",
+    "verbundPartner": [
+      "UP",
+      "TUB",
+      "HU"
+    ],
+    "zoteroKey": "seltmann2025a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-02",
+    "year": 2025,
+    "month": 2,
+    "authors": [
+      "Altenhöner, Reinhard",
+      "Ritz, Raphael",
+      "Schimmler, Sonja",
+      "Weimer, Lukas"
+    ],
+    "title": "Proceedings of the first Base4NFDI User Conference (UC4B2024)",
+    "type": "Herausgeberschaft",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Base4NFDI User Conference 2024, Berlin",
+    "doi": "10.5281/zenodo.14842796",
+    "url": "https://doi.org/10.5281/zenodo.14842796",
+    "activityId": "A-2024-034",
+    "event": "Base4NFDI User Conference",
+    "verbundPartner": [
+      "TUB"
+    ],
+    "zoteroKey": "altenhoner2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-03",
+    "year": 2025,
+    "month": 2,
+    "authors": [
+      "Schneider, Philipp",
+      "Rohe, Jonas",
+      "Seltmann, Melanie",
+      "Trilcke, Peer",
+      "Faust, Anna",
+      "Büdenbender, Stefan",
+      "Urbaum, Dorothee",
+      "Schmunk, Stefan",
+      "Skorinkin, Daniil",
+      "Hiltmann, Torsten"
+    ],
+    "title": "OERs Under Construction. Ein Workshop zu Gestaltung und Evaluierung von Open Educational Resources für die Digital Humanities",
+    "type": "Workshop-Beschreibung",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "DHd 2025, Bielefeld (Book of Abstracts)",
+    "doi": "10.5281/zenodo.14943184",
+    "url": "https://doi.org/10.5281/zenodo.14943184",
+    "activityId": "A-2025-004",
+    "event": "DHd Konferenz",
+    "verbundPartner": [
+      "UP",
+      "FU",
+      "HU"
+    ],
+    "zoteroKey": "schneider2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-04",
+    "year": 2025,
+    "month": 2,
+    "authors": [
+      "Sluyter-Gäthje, Henny",
+      "Skorinkin, Daniil",
+      "Trilcke, Peer",
+      "Chlastak, Maria",
+      "Samoilova, Evgenia",
+      "Seltmann, Melanie"
+    ],
+    "title": "QUADRIGA-Fallstudien zur Datenkompetenz in den Humanities: Jupyter Books als \"scalable Open Educational Resources\"",
+    "type": "Konferenzbeitrag (Abstract)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "DHd 2025, Bielefeld (Book of Abstracts)",
+    "doi": "10.5281/zenodo.14942998",
+    "url": "https://doi.org/10.5281/zenodo.14942998",
+    "activityId": "A-2025-005",
+    "event": "DHd Konferenz",
+    "verbundPartner": [
+      "UP",
+      "HU"
+    ],
+    "zoteroKey": "sluyter-gathje2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-05",
+    "year": 2025,
+    "month": 2,
+    "authors": [
+      "Sluyter-Gäthje, Henny",
+      "Skorinkin, Daniil",
+      "Trilcke, Peer",
+      "Chlastak, Maria",
+      "Samoilova, Evgenia",
+      "Seltmann, Melanie"
+    ],
+    "title": "QUADRIGA-Fallstudien zur Datenkompetenz in den Humanities: Jupyter Books als \"scalable Open Educational Resources\"",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "DHd 2025, Bielefeld",
+    "doi": "10.5281/zenodo.14944528",
+    "url": "https://doi.org/10.5281/zenodo.14944528",
+    "activityId": "A-2025-005",
+    "event": "DHd Konferenz",
+    "verbundPartner": [],
+    "zoteroKey": "sluyter-gathje2025b",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-06",
+    "year": 2025,
+    "month": 3,
+    "authors": [
+      "Neuroth, Heike",
+      "Petras, Vivien",
+      "Schnaitter, Hannes",
+      "Seltmann, Melanie",
+      "Walter, Paul"
+    ],
+    "title": "Das QUADRIGA-Datenkompetenzframework als Basis für die Entwicklung von Lehr- und Lernressourcen",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "ISI 2025, Chemnitz – Proceedings (vwh), S. 316–331",
+    "doi": "10.5281/zenodo.14925620",
+    "url": "https://doi.org/10.5281/zenodo.14925620",
+    "activityId": "A-2025-008",
+    "event": "ISI2025",
+    "verbundPartner": [
+      "FHP",
+      "HU"
+    ],
+    "zoteroKey": "neuroth2025c",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-07",
+    "year": 2025,
+    "month": 3,
+    "authors": [
+      "Seltmann, Melanie",
+      "Petras, Vivien",
+      "Schnaitter, Hannes"
+    ],
+    "title": "Datenkompetenzerwerb mit OER: QUADRIGA — das Berlin-Brandenburgische Datenkompetenzzentrum für Digital Humanities, Verwaltungswissenschaften, Informatik und Informationswissenschaft",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "ISI 2025, Chemnitz – Proceedings (vwh), S. 392–398",
+    "doi": "10.5281/zenodo.14925618",
+    "url": "https://doi.org/10.5281/zenodo.14925618",
+    "activityId": "A-2025-007",
+    "event": "ISI2025",
+    "verbundPartner": [
+      "HU"
+    ],
+    "zoteroKey": "seltmann2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-08",
+    "year": 2025,
+    "month": 3,
+    "authors": [
+      "Petras, Vivien",
+      "Neuroth, Heike",
+      "Seltmann, Melanie",
+      "Schnaitter, Hannes",
+      "Walter, Paul"
+    ],
+    "title": "QUADRIGA Datenkompetenzframework V 3.3",
+    "type": "Framework",
+    "category": "Konzepte & Frameworks",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.15058057",
+    "url": "https://doi.org/10.5281/zenodo.15058057",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "FHP",
+      "HU"
+    ],
+    "zoteroKey": "petras2025d",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-09",
+    "year": 2025,
+    "month": 6,
+    "authors": [
+      "Skorinkin, Daniil",
+      "Sluyter-Gäthje, Henny",
+      "Trilcke, Peer"
+    ],
+    "title": "Quantitative Analyse der Medienwellen der Spanischen Grippe (1918/19). Eine Fallstudie",
+    "type": "OER",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.15703503",
+    "url": "https://doi.org/10.5281/zenodo.15703503",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "UP"
+    ],
+    "zoteroKey": "skorinkin2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-10",
+    "year": 2025,
+    "month": 6,
+    "authors": [
+      "Plomin, Jana",
+      "Schmeling, Juliane",
+      "Walter, Paul",
+      "Schulze, Anton"
+    ],
+    "title": "Fallstudie I - Tabelle. Reproduzierbarkeit von Datenanalysen",
+    "type": "OER",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.15703541",
+    "url": "https://doi.org/10.5281/zenodo.15703541",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "FHP",
+      "FOKUS"
+    ],
+    "zoteroKey": "plomin2025b",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-11",
+    "year": 2025,
+    "month": 6,
+    "authors": [
+      "Demir, D.",
+      "Grotkopp, Matthias"
+    ],
+    "title": "Affektrhetorik in Online-Videos zur Klimakrise. Datengestützte Analysen audiovisueller Muster",
+    "type": "OER",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.15703510",
+    "url": "https://doi.org/10.5281/zenodo.15703510",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "FU"
+    ],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-12",
+    "year": 2025,
+    "month": 6,
+    "authors": [
+      "Schnaitter, Hannes",
+      "Islam, Lamia",
+      "Samoilova, Evgenia"
+    ],
+    "title": "OER Workshop",
+    "type": "Workshop-Material",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "QUADRIGA-Jahrestagung 2025",
+    "doi": "10.5281/zenodo.15718702",
+    "url": "https://doi.org/10.5281/zenodo.15718702",
+    "activityId": "A-2025-020",
+    "event": "Jahrestagung 2025 – Workshop: OER best-practices",
+    "verbundPartner": [
+      "UP",
+      "HU"
+    ],
+    "zoteroKey": "schnaitter2025f",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-13",
+    "year": 2025,
+    "month": 6,
+    "authors": [
+      "Seltmann, Melanie"
+    ],
+    "title": "Datenkompetenzen stärken mit QUADRIGA",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Text+ Plenary 2025, Göttingen",
+    "doi": "10.5281/zenodo.16025220",
+    "url": "https://doi.org/10.5281/zenodo.16025220",
+    "activityId": "A-2025-016",
+    "event": "Text+ Plenary + DARIAH Annual Meeting",
+    "verbundPartner": [
+      "HU"
+    ],
+    "zoteroKey": "seltmann2025f",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-14",
+    "year": 2025,
+    "month": 7,
+    "authors": [
+      "Schnaitter, Hannes",
+      "Samoilova, Evgenia",
+      "Islam, Lamia"
+    ],
+    "title": "QUADRIGA OERs: erstellen und gestalten mit Jupyter Book. QUADRIGA Open Educational Resources: Template",
+    "type": "Template/Software",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.15807293",
+    "url": "https://doi.org/10.5281/zenodo.15807293",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "UP",
+      "HU"
+    ],
+    "zoteroKey": "schnaitter2025e",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-15",
+    "year": 2025,
+    "month": 8,
+    "authors": [
+      "Seltmann, Melanie",
+      "Chlastak, Maria",
+      "Buchholz, Bettina",
+      "Lucke, Ulrike",
+      "Samoilova, Evgenia",
+      "Schimmler, Sonja"
+    ],
+    "title": "Framing Data Literacy. The Competence Centre for Data Literacy QUADRIGA",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "CoRDI 2025, Aachen",
+    "doi": "10.5281/zenodo.16813536",
+    "url": "https://doi.org/10.5281/zenodo.16813536",
+    "activityId": "A-2025-027",
+    "event": "Conference on Research Data Infrastructure (CoRDI)",
+    "verbundPartner": [
+      "UP",
+      "TUB",
+      "HU"
+    ],
+    "zoteroKey": "seltmann2025d",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-16",
+    "year": 2025,
+    "month": 8,
+    "authors": [
+      "Seltmann, Melanie",
+      "Chlastak, Maria",
+      "Buchholz, Bettina",
+      "Lucke, Ulrike",
+      "Samoilova, Evgenia",
+      "Schimmler, Sonja"
+    ],
+    "title": "Framing Data Literacy. The Competence Centre for Data Literacy QUADRIGA. Poster",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "CoRDI 2025, Aachen",
+    "doi": "10.5281/zenodo.17129442",
+    "url": "https://doi.org/10.5281/zenodo.17129442",
+    "activityId": "A-2025-027",
+    "event": "Conference on Research Data Infrastructure (CoRDI)",
+    "verbundPartner": [
+      "UP",
+      "TUB",
+      "HU"
+    ],
+    "zoteroKey": "seltmann2025b",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-17",
+    "year": 2025,
+    "month": 9,
+    "authors": [
+      "Mandieva, Eliza",
+      "Plomin, Jana"
+    ],
+    "title": "Jana Plomin: Open Data trifft Open Learning – Mit OER zur Datenkompetenz in der Verwaltungswissenschaft",
+    "type": "Blogbeitrag",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "IZ D2MCM Blog (HU Berlin)",
+    "doi": null,
+    "url": "https://www.izd2m.hu-berlin.de/blog-posts/2025/09/08/bp_Plomin.html",
+    "activityId": "A-2025-026",
+    "event": "Cookie Talks",
+    "verbundPartner": [
+      "FOKUS"
+    ],
+    "zoteroKey": "mandieva2025a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-18",
+    "year": 2025,
+    "month": 9,
+    "authors": [
+      "Seltmann, Melanie"
+    ],
+    "title": "OA loves OER. Bedarfserhebung zu OER im Kontext Open Access",
+    "type": "Vortrag/Folien",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "Open-Access-Tage 2025, Konstanz",
+    "doi": "10.5281/zenodo.17129582",
+    "url": "https://doi.org/10.5281/zenodo.17129582",
+    "activityId": "A-2025-036",
+    "event": "Open Access Tage 2025",
+    "verbundPartner": [
+      "HU"
+    ],
+    "zoteroKey": "seltmann2025c",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-19",
+    "year": 2025,
+    "month": 10,
+    "authors": [
+      "Mandieva, Eliza",
+      "Sluyter-Gäthje, Henny"
+    ],
+    "title": "Fallstudienbasierte Open Education Resource (OER) zur quantitativen Analyse von Textdaten.",
+    "type": "Blogbeitrag",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "IZ D2MCM Blog (HU Berlin)",
+    "doi": null,
+    "url": "https://www.izd2m.hu-berlin.de/blog-posts/2025/10/01/bp-Sluyter-Gaethje.html",
+    "activityId": "A-2025-011",
+    "event": "Cookie Talks",
+    "verbundPartner": [
+      "UP"
+    ],
+    "zoteroKey": "mandieva2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-20",
+    "year": 2025,
+    "month": null,
+    "authors": [
+      "Plomin, Jana",
+      "Walter, Paul",
+      "Schnaitter, Hannes",
+      "Schmeling, Juliane"
+    ],
+    "title": "From data to knowledge: OER-supported teaching of data literacy in administrative science",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": true,
+    "venue": "INFORMATIK 2025 (GI), S. 1255–1264",
+    "doi": "10.18420/inf2025_110",
+    "url": "https://doi.org/10.18420/inf2025_110",
+    "activityId": "A-2025-034",
+    "event": "Informatik Festival 2025",
+    "verbundPartner": [
+      "FHP",
+      "FOKUS",
+      "HU"
+    ],
+    "zoteroKey": "plomin2025a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-21",
+    "year": 2025,
+    "month": null,
+    "authors": [
+      "Schnaitter, Hannes",
+      "Samoilova, Evgenia",
+      "Islam, Lamia"
+    ],
+    "title": "A Jupyter Book Template for Research-Based Open Educational Resources in Data Literacy",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "INFORMATIK 2025 (GI) – RDSC-Workshop",
+    "doi": "10.18420/inf2025_111",
+    "url": "https://doi.org/10.18420/inf2025_111",
+    "activityId": "A-2025-032",
+    "event": "Workshop „Research Data and Software Competencies“ (RDSC), INFORMATIK 2025",
+    "verbundPartner": [
+      "UP",
+      "HU"
+    ],
+    "zoteroKey": "schnaitter2025g",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-22",
+    "year": 2025,
+    "month": null,
+    "authors": [
+      "Samoilova, Evgenia",
+      "Schimmler, Sonja"
+    ],
+    "title": "Research Data and Software Competencies Workshop 2025: Summary",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "INFORMATIK 2025 (GI) – RDSC-Workshop",
+    "doi": "10.18420/inf2025_106",
+    "url": "https://doi.org/10.18420/inf2025_106",
+    "activityId": "A-2025-032",
+    "event": "Workshop „Research Data and Software Competencies“ (RDSC), INFORMATIK 2025",
+    "verbundPartner": [
+      "UP",
+      "TUB"
+    ],
+    "zoteroKey": "samoilova2025",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-23",
+    "year": 2025,
+    "month": null,
+    "authors": [
+      "Bernoth, Jan",
+      "Buchholz, Bettina",
+      "Hennig, Christine",
+      "Janz, Alicia",
+      "Lucke, Ulrike",
+      "Samoilova, Evgenia",
+      "Schimmler, Sonja"
+    ],
+    "title": "From Research Data to Research Software Competencies: Results from a Workshop",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "INFORMATIK 2025 (GI), S. 1227",
+    "doi": "10.18420/inf2025_107",
+    "url": "https://doi.org/10.18420/inf2025_107",
+    "activityId": "A-2025-032",
+    "event": "Workshop „Research Data and Software Competencies“ (RDSC), INFORMATIK 2025",
+    "verbundPartner": [
+      "UP",
+      "TUB"
+    ],
+    "zoteroKey": "zotero-item-6979",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-24",
+    "year": 2025,
+    "month": null,
+    "authors": [],
+    "title": "QUADRIGA Navigator",
+    "type": "Software/Web",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "QUADRIGA Navigator (Fraunhofer FOKUS)",
+    "doi": null,
+    "url": "https://quadriga.fokus.fraunhofer.de/",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [
+      "TUB"
+    ],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-25",
+    "year": 2025,
+    "month": null,
+    "authors": [
+      "Schimmler, Sonja",
+      "Hennig, Christine",
+      "Lucke, Ulrike",
+      "Bernoth, Jan"
+    ],
+    "title": "Forschungsdaten- und Forschungssoftware-Kompetenzen stärken (Teil 1/3)",
+    "type": "Podcast",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "NFDI-Podcast „For a FAIR Data Future“",
+    "doi": null,
+    "url": "https://youtu.be/8gMwt-BbHB0",
+    "activityId": "A-2025-051",
+    "event": "NFDI-Podcast „For a FAIR Data Future“: drei Folgen „Forschungsdaten- und Softwarekompetenzen stärken“",
+    "verbundPartner": [
+      "TUB"
+    ],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-26",
+    "year": 2025,
+    "month": null,
+    "authors": [],
+    "title": "Forschungsdaten- und Softwarekompetenzen stärken (Teil 2/3)",
+    "type": "Podcast",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "NFDI-Podcast „For a FAIR Data Future“",
+    "doi": null,
+    "url": "https://www.nfdi.de/nfdi-podcasts/",
+    "activityId": "A-2025-051",
+    "event": "NFDI-Podcast „For a FAIR Data Future“: drei Folgen „Forschungsdaten- und Softwarekompetenzen stärken“",
+    "verbundPartner": [
+      "UP"
+    ],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2025-27",
+    "year": 2025,
+    "month": null,
+    "authors": [],
+    "title": "Forschungsdaten- und Softwarekompetenzen stärken (Teil 3/3)",
+    "type": "Podcast",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "NFDI-Podcast „For a FAIR Data Future“",
+    "doi": null,
+    "url": null,
+    "activityId": "A-2025-051",
+    "event": "NFDI-Podcast „For a FAIR Data Future“: drei Folgen „Forschungsdaten- und Softwarekompetenzen stärken“",
+    "verbundPartner": [],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-01",
+    "year": 2026,
+    "month": 2,
+    "authors": [
+      "Walter, Paul",
+      "Neuroth, Heike",
+      "Petras, Vivien",
+      "Schnaitter, Hannes",
+      "Seltmann, Melanie"
+    ],
+    "title": "Community feedback on the QUADRIGA Data Literacy Framework",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "RDA-DE 2026, Potsdam",
+    "doi": "10.5281/zenodo.18545204",
+    "url": "https://doi.org/10.5281/zenodo.18545204",
+    "activityId": "A-2026-004",
+    "event": "RDA-DE 2026",
+    "verbundPartner": [],
+    "zoteroKey": "walter2026",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-02",
+    "year": 2026,
+    "month": 2,
+    "authors": [
+      "Trajković-Filipović, Stefan"
+    ],
+    "title": "Making it Last: Factors for the Long-Term Availability of Data Literacy Resources",
+    "type": "Poster",
+    "category": "Poster & Folien",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "vermutlich RDA-DE 2026, Potsdam",
+    "doi": "10.5281/zenodo.18641199",
+    "url": "https://doi.org/10.5281/zenodo.18641199",
+    "activityId": "A-2026-004",
+    "event": "RDA-DE 2026",
+    "verbundPartner": [],
+    "zoteroKey": "trajkovic-filipovic2026",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-03",
+    "year": 2026,
+    "month": 2,
+    "authors": [
+      "Cremer, Fabian",
+      "Helling, Patrick",
+      "Horstmann, Jan",
+      "Seltmann, Melanie",
+      "Steyer, Timo",
+      "Söring, Sibylle"
+    ],
+    "title": "DOI-Stories: Erfolgreich Daten Publizieren in den DH.",
+    "type": "Workshop-Beschreibung",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "DHd 2026, Wien (Book of Abstracts)",
+    "doi": "10.5281/zenodo.18702767",
+    "url": "https://doi.org/10.5281/zenodo.18702767",
+    "activityId": "A-2026-003",
+    "event": "DHd 2026",
+    "verbundPartner": [],
+    "zoteroKey": "cremer2026",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-04",
+    "year": 2026,
+    "month": 3,
+    "authors": [
+      "Seltmann, Melanie"
+    ],
+    "title": "Datenkompetenzen in informationswissenschaftlichen Studiengängen",
+    "type": "Blogbeitrag",
+    "category": "Medien & Blog",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Linguence (Blog)",
+    "doi": null,
+    "url": "https://linguence.hypotheses.org/3286",
+    "activityId": "A-2026-006",
+    "event": "Community-Workshop InfoWiss für Curriculare Empfehlungen (online)",
+    "verbundPartner": [],
+    "zoteroKey": "seltmann2026b",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-05",
+    "year": 2026,
+    "month": 4,
+    "authors": [
+      "Plomin, Jana",
+      "Walter, Paul",
+      "Schmeling, Juliane",
+      "Dakruni, Sami"
+    ],
+    "title": "Offene Daten im urbanen Raum: Datenportale, Metadaten und die Datenabfrage mit SPARQL. QUADRIGA Open Educational Resources: Tabelle 2",
+    "type": "OER",
+    "category": "OER & Software",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.19494511",
+    "url": "https://doi.org/10.5281/zenodo.19494511",
+    "activityId": null,
+    "event": null,
+    "verbundPartner": [],
+    "zoteroKey": "plomin2026",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-06",
+    "year": 2026,
+    "month": 5,
+    "authors": [
+      "Solanki, Dhwani",
+      "Venkatesh, Suhasini",
+      "Filiposka, Sonja",
+      "Schnaitter, Hannes",
+      "Juty, Nick",
+      "Samoilova, Evgenia",
+      "Schnitzer, Helena",
+      "Steiner, Petra",
+      "Voigt, Martin",
+      "Castro, Leyla Jael"
+    ],
+    "title": "Metadata Crosswalks on schema:LearningResource",
+    "type": "Datensatz",
+    "category": "Daten",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "Zenodo",
+    "doi": "10.5281/zenodo.20190407",
+    "url": "https://doi.org/10.5281/zenodo.20190407",
+    "activityId": "A-2025-023",
+    "event": "Hackathon - Metadata with Schema.org for Training Materials in Kooperation mit DiscoRSE und NFDI4DS",
+    "verbundPartner": [],
+    "zoteroKey": "solanki2026a",
+    "fundingPhase": "Phase 1"
+  },
+  {
+    "id": "P-2026-07",
+    "year": 2026,
+    "month": null,
+    "authors": [
+      "Homaeipour, Sousan",
+      "Guo, Xuanchi",
+      "Chen, Zongxiong",
+      "Zhang, Yue",
+      "Schimmler, Sonja"
+    ],
+    "title": "QUADRIGA Navigator: Competence-Oriented Discovery for Jupyter Book-Based OERs",
+    "type": "Konferenzbeitrag (Paper)",
+    "category": "Fachpublikation",
+    "status": "veröffentlicht",
+    "peerReviewed": null,
+    "venue": "INFORMATIK 2026, hrsg. von J. Dehne, F. Tschorsch, D. Stollberg. Lecture Notes in Informatics (LNI), Gesellschaft für Informatik, Bonn 2026, S. 843 ff.",
+    "doi": null,
+    "url": null,
+    "activityId": "A-2026-025",
+    "event": "4. DaDiSC-Community-Workshop „Aktuelle Entwicklungen und Perspektiven im Bereich Data und Digital Science“ (INFORMATIK 2026)",
+    "verbundPartner": [
+      "TUB",
+      "FOKUS"
+    ],
+    "zoteroKey": null,
+    "fundingPhase": "Phase 1"
+  }
 ]

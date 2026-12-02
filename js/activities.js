@@ -1,4 +1,4 @@
-// community.js  –  Data loading & chart rendering for community.html
+// activities.js  –  Data loading & chart rendering for activities.html
 
 const DATA_BASE = 'data/';
 
@@ -8,27 +8,6 @@ async function loadJSON(filename) {
   const res = await fetch(DATA_BASE + filename);
   if (!res.ok) throw new Error(`Could not fetch ${filename}`);
   return res.json();
-}
-
-function countBy(arr, key) {
-  const map = {};
-  arr.forEach(item => {
-    const raw = item[key];
-    if (!raw) return;
-    const parts = String(raw).split(/[;,]/).map(s => s.trim()).filter(Boolean);
-    parts.forEach(p => { map[p] = (map[p] || 0) + 1; });
-  });
-  return map;
-}
-
-function uniqueValues(arr, key) {
-  const set = new Set();
-  arr.forEach(item => {
-    const raw = item[key];
-    if (!raw) return;
-    String(raw).split(/[;,]/).map(s => s.trim()).filter(Boolean).forEach(v => set.add(v));
-  });
-  return [...set].sort();
 }
 
 // Project palette – matches styles.css tokens and charts.js PALETTE/BLOOM_COLORS
@@ -46,6 +25,12 @@ const COMM_PALETTE = [
   '#e89f7f',   // warm orange
   '#e57b7f',   // soft red
   '#abb0bc',   // default grey
+  '#6d597a',   // deeper muted purple
+  '#e7a9c0',   // soft pink (matches --card-bg-pink)
+  '#c58a5a',   // amber / brown
+  '#77a88f',   // deeper green (matches --card-bg-green)
+  '#5fa8b8',   // deeper teal / cyan
+  '#5b6b8c',   // slate blue
 ];
 
 // ── KPI counter-up ────────────────────────────────────────────────────────────
@@ -110,6 +95,14 @@ function renderHBar(elId, categories, data, color, height) {
   }).render();
 }
 
+// Height ApexCharts uses for a horizontal bar of `counts` many categories.
+// Used to size the neighbouring donut so the two cards have matching height
+// and there is no empty strip under the shorter of the two charts.
+function barHeight(counts) {
+  const n = Object.keys(counts).length;
+  return Math.max(200, n * 38);
+}
+
 // ── Area timeline chart ───────────────────────────────────────────────────────
 function renderTimeline(elId, yearData, color) {
   const el = document.getElementById(elId);
@@ -165,65 +158,72 @@ function renderTagCloud(elId, values, cssClass) {
 }
 
 // ── Main ──────────────────────────────────────────────────────────────────────
-async function initCommunity() {
+const SECTION_BEITRAEGE = 'Beiträge auf Veranstaltungen Dritter';
+const SECTION_EIGENE    = 'Eigene Veranstaltungen';
+
+async function initActivities() {
   try {
-    const [veranstalData, beitraegeData, pubData] = await Promise.all([
-      loadJSON('Durchgef%C3%BChrte_externe_Veranstal.json'),
-      loadJSON('Eigene_Beitr%C3%A4ge_extern.json'),
-      loadJSON('Publikationen.json')
+    const [stats, pubStats] = await Promise.all([
+      loadJSON('register-stats.json'),
+      loadJSON('publikationen-stats.json')
     ]);
 
     // ── KPIs ────────────────────────────────────────────────────────────────
-    setKPI('kpi-beitraege', beitraegeData.length);
-    setKPI('kpi-veranstaltungen', veranstalData.length);
-    setKPI('kpi-publikationen', pubData.length);
+    setKPI('kpi-beitraege', stats.bySection[SECTION_BEITRAEGE]);
+    setKPI('kpi-veranstaltungen', stats.bySection[SECTION_EIGENE]);
+    setKPI('kpi-teilnehmende', stats.totalParticipants);
+    setKPI('kpi-publikationen', pubStats.total);
 
-    // ── Durchgeführte externe Veranstaltungen ────────────────────────────────
-    // Typ der Veranstaltung – donut
-    const typCounts = countBy(veranstalData, 'Typ der Veranstaltung');
-    renderDonut('chart-veranstal-typ', Object.keys(typCounts), Object.values(typCounts), COMM_PALETTE);
+    // ── Beiträge auf Veranstaltungen Dritter ────────────────────────────────
+    // Beitragsformat (Register N) – horizontal bar
+    const beitragFormatCounts = stats.byFormat[SECTION_BEITRAEGE];
+    const beitragFormatEntries = Object.entries(beitragFormatCounts).sort((a, b) => b[1] - a[1]);
+    renderHBar('chart-veranstal-format', beitragFormatEntries.map(e => e[0]), beitragFormatEntries.map(e => e[1]), '#638ecb'); // indigo
 
+    // Veranstaltungstyp (Register M) – donut  (height matches the adjacent bar)
+    const beitragTypCounts = stats.byEventType[SECTION_BEITRAEGE];
+    renderDonut('chart-veranstal-typ', Object.keys(beitragTypCounts), Object.values(beitragTypCounts), COMM_PALETTE, barHeight(beitragFormatCounts));
 
-    // Externe Partner tag cloud
-    renderTagCloud('tags-externe-partner', uniqueValues(veranstalData, 'Externe Partner (Liste)'), 'tag-indigo');
+    // Veranstalter (normiert) (Register I) – tag cloud (Beiträge auf Dritter)
+    renderTagCloud('tags-veranstalter', stats.veranstalter, 'tag-web');
 
-    // ── Eigene Beiträge extern ───────────────────────────────────────────────
-    // Art des Beitrags – horizontal bar
-    const artCounts = countBy(beitraegeData, 'Art des Beitrags (z.B. Vortrag, Poster, Panel)');
-    const artEntries = Object.entries(artCounts).sort((a, b) => b[1] - a[1]);
-    renderHBar('chart-beitraege-art', artEntries.map(e => e[0]), artEntries.map(e => e[1]), '#638ecb'); // indigo
+    // ── Eigene Veranstaltungen (inkl. Ko-Organisation) ─────────────────────
+    // Beitragsformat (Register N) – horizontal bar
+    const eigenFormatCounts = stats.byFormat[SECTION_EIGENE];
+    const eigenFormatEntries = Object.entries(eigenFormatCounts).sort((a, b) => b[1] - a[1]);
+    renderHBar('chart-eigene-format', eigenFormatEntries.map(e => e[0]), eigenFormatEntries.map(e => e[1]), '#638ecb'); // indigo
 
+    // Veranstaltungstyp (Register M) – donut (height matches the adjacent bar)
+    const eigenTypCounts = stats.byEventType[SECTION_EIGENE];
+    renderDonut('chart-eigene-typ', Object.keys(eigenTypCounts), Object.values(eigenTypCounts), COMM_PALETTE, barHeight(eigenFormatCounts));
 
-    // Veranstaltende Organisation – tag cloud
-    renderTagCloud('tags-org', uniqueValues(beitraegeData, 'Veranstaltende Organisation'), 'tag-web');
+    // Kooperationspartner (normiert) (Register K) – tag cloud (Eigene Veranstaltungen)
+    renderTagCloud('tags-kooperationspartner', stats.kooperationspartner, 'tag-indigo');
 
-    // ── Publikationen ────────────────────────────────────────────────────────
-    const pubTypeLabels = {
-      conferencePaper: 'Konferenzpaper', journalArticle: 'Zeitschriftenartikel',
-      presentation: 'Präsentation', dataset: 'Datensatz', computerProgram: 'Software',
-      blogPost: 'Blogbeitrag', book: 'Buch', document: 'Dokument', videoRecording: 'Video'
-    };
-    const pubTypCounts = countBy(pubData, 'Art der Publikation');
+    // ── Publikationen (from publikationen-stats.json) ─────────────────────
+    // Donut: Publikationstyp (col F)
+    const pubTypeCounts = pubStats.byType;
     renderDonut('chart-pub-typ',
-      Object.keys(pubTypCounts).map(k => pubTypeLabels[k] || k),
-      Object.values(pubTypCounts), COMM_PALETTE, 420);
+      Object.keys(pubTypeCounts).map(k => k),
+      Object.values(pubTypeCounts), COMM_PALETTE, 420);
 
-    // Stacked bar: per year per type
-    const pubYears = [...new Set(pubData.map(d => String(d['Datum der Publikation'])).filter(Boolean))].sort();
-    const pubTypes = Object.keys(pubTypCounts);
-    const seriesData = pubTypes.map(typ => ({
-      name: pubTypeLabels[typ] || typ,
-      data: pubYears.map(y => pubData.filter(d => String(d['Datum der Publikation']) === y && d['Art der Publikation'] === typ).length)
+    // Stacked bar: per year, per Kategorie (col G x col B)
+    const pubCross = pubStats.byYearCategory || {};
+    const pubCats = Object.keys(pubCross);
+    const pubYears = [...new Set(pubCats.flatMap(c => Object.keys(pubCross[c] || {})))].sort();
+    const pubSeries = pubCats.map(cat => ({
+      name: cat,
+      data: pubYears.map(y => (pubCross[cat][y] || 0))
     }));
-    renderStackedBar('chart-pub-year', pubYears, seriesData, 350);
+    renderStackedBar('chart-pub-year', pubYears, pubSeries, 350);
 
     document.getElementById('comm-loading').classList.add('d-none');
 
   } catch (err) {
-    console.error('Community page error:', err);
+    console.error('Activities page error:', err);
     const el = document.getElementById('comm-loading');
     if (el) { el.textContent = 'Fehler beim Laden: ' + err.message; el.className = 'alert alert-danger'; }
   }
 }
 
-document.addEventListener('DOMContentLoaded', initCommunity);
+document.addEventListener('DOMContentLoaded', initActivities);

@@ -24,7 +24,7 @@ function loadNavbar() {
           <a class="nav-link" href="index.html" id="nav-index">QUADRIGA OER</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="community.html" id="nav-community">Veranstaltungen, Beiträge und Publikationen</a>
+          <a class="nav-link" href="activities.html" id="nav-activities">Aktivitäten in Wissenschaft und Öffentlichkeit</a>
         </li>
       </ul>
     </div>
@@ -37,10 +37,10 @@ function loadNavbar() {
     
     // Set active class based on current URL
     const path = window.location.pathname;
-    if (path.includes('community.html')) {
-      document.getElementById('nav-community').classList.add('active');
+    if (path.includes('activities.html')) {
+      document.getElementById('nav-activities').classList.add('active');
     } else {
-      // Default to index being active if not on community
+      // Default to index being active if not on activities.html
       document.getElementById('nav-index').classList.add('active');
     }
   }
