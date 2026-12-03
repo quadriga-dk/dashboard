@@ -1,8 +1,8 @@
 [
   {
     "id": "Teilnehmer-101",
-    "activityId": null,
-    "event": null,
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
     "caseStudyArea": "Text",
     "round": null,
     "caseStudy": "Text/Python",
@@ -31,8 +31,8 @@
   },
   {
     "id": "Teilnehmer-104",
-    "activityId": null,
-    "event": null,
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
     "caseStudyArea": "Text",
     "round": null,
     "caseStudy": "Text/Python",
@@ -41,8 +41,8 @@
   },
   {
     "id": "Teilnehmer-105",
-    "activityId": null,
-    "event": null,
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
     "caseStudyArea": "Text",
     "round": null,
     "caseStudy": "Text/Python",
@@ -51,8 +51,8 @@
   },
   {
     "id": "Teilnehmer-106",
-    "activityId": null,
-    "event": null,
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
     "caseStudyArea": "Text",
     "round": null,
     "caseStudy": "Text/Python",
@@ -61,8 +61,8 @@
   },
   {
     "id": "Teilnehmer-107",
-    "activityId": null,
-    "event": null,
+    "activityId": "A-2026-015",
+    "event": "BiblioCon",
     "caseStudyArea": "Text",
     "round": null,
     "caseStudy": "Text/Python",
@@ -122,7 +122,7 @@
   {
     "id": "Teilnehmer-113",
     "activityId": "A-2026-022",
-    "event": "Workshop Erprobung Bild 3",
+    "event": "Workshop „Filmwissenschaftliche Forschungsdaten publizieren“ – Erprobung Bild III",
     "caseStudyArea": "Bewegtes Bild",
     "round": 3,
     "caseStudy": "Bild 3 Umfrage",
@@ -132,7 +132,7 @@
   {
     "id": "Teilnehmer-114",
     "activityId": "A-2026-022",
-    "event": "Workshop Erprobung Bild 3",
+    "event": "Workshop „Filmwissenschaftliche Forschungsdaten publizieren“ – Erprobung Bild III",
     "caseStudyArea": "Bewegtes Bild",
     "round": 3,
     "caseStudy": "Bild 3 Umfrage",
@@ -142,7 +142,7 @@
   {
     "id": "Teilnehmer-115",
     "activityId": "A-2026-022",
-    "event": "Workshop Erprobung Bild 3",
+    "event": "Workshop „Filmwissenschaftliche Forschungsdaten publizieren“ – Erprobung Bild III",
     "caseStudyArea": "Bewegtes Bild",
     "round": 3,
     "caseStudy": "Bild 3 Umfrage",
@@ -152,7 +152,7 @@
   {
     "id": "Teilnehmer-116",
     "activityId": "A-2026-022",
-    "event": "Workshop Erprobung Bild 3",
+    "event": "Workshop „Filmwissenschaftliche Forschungsdaten publizieren“ – Erprobung Bild III",
     "caseStudyArea": "Bewegtes Bild",
     "round": 3,
     "caseStudy": "Bild 3 Umfrage",
@@ -162,11 +162,431 @@
   {
     "id": "Teilnehmer-117",
     "activityId": "A-2026-022",
-    "event": "Workshop Erprobung Bild 3",
+    "event": "Workshop „Filmwissenschaftliche Forschungsdaten publizieren“ – Erprobung Bild III",
     "caseStudyArea": "Bewegtes Bild",
     "round": 3,
     "caseStudy": "Bild 3 Umfrage",
     "score": 5,
     "comment": null
+  },
+  {
+    "id": "Teilnehmer-121",
+    "activityId": "A-2026-034",
+    "event": "Interviews mit Zielgruppe: Text I (2), Text III (2); Expertinneninterview Tabelle III (IW)",
+    "caseStudyArea": "Tabelle",
+    "round": 3,
+    "caseStudy": "Tabelle 3 Interview",
+    "score": 5,
+    "comment": "In überarbeiteter Form; Inspiration für eigene Carpentries-Kurse zu Dashboards"
+  },
+  {
+    "id": "Teilnehmer-122",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-123",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-124",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": "Gut: Easy to manage"
+  },
+  {
+    "id": "Teilnehmer-125",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 3,
+    "comment": "Gut: Die Visualisierung mit WordCloud."
+  },
+  {
+    "id": "Teilnehmer-126",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 5,
+    "comment": "Gut: I have not used Jupyter Notebook yet, but I like that it allows notes, code, and results to be combined in one place.; Verbessern: It could be improved by providing more guidance or support for participants who are new to Python or NLP, so everyone can keep up with the exercises."
+  },
+  {
+    "id": "Teilnehmer-127",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": "Gut: Die Interaktivität durch Input-Möglichkeiten.; Verbessern: Das Notebook ist zu umgänglich für eine Einzelsitzung. Für dieses Format wäre ein kleineres Notebook besser, damit für Nutzerinnen auf unterschiedlichen Niveaustufen Zeit zur Reflexion des Gelernten bleibt."
+  },
+  {
+    "id": "Teilnehmer-128",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 5,
+    "comment": "Gut: It is easy to understand and follow."
+  },
+  {
+    "id": "Teilnehmer-129",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-130",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": "Gut: einfach, verständlich"
+  },
+  {
+    "id": "Teilnehmer-131",
+    "activityId": "A-2025-043",
+    "event": "Digital Humanities Early Career Fellowship 2025/26 (DH-Netzwerk UP mit PoGS): Einsatz Text-I-Notebook",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 Notebook (Early Career Fellowship 2025)",
+    "score": 4,
+    "comment": "Gut: die Datenanalyse und die grafische Darstellung der Daten; Verbessern: Mehr Sitzungen mit Jupiter Notebook einplanen, um eigene und selbstständige Anwendung zu fördern"
+  },
+  {
+    "id": "Teilnehmer-132",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 4,
+    "comment": "Gut: Nachvollziehbar; Verbessern: Die Beleuchtungen betonen"
+  },
+  {
+    "id": "Teilnehmer-133",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 3,
+    "comment": "Gut: Thema der spanischen Grippe, Operationalisierung und Analyse waren die spannensten Kapitel aber alle Kapitel haben spaß gemacht, didaktischer Aufbau mit Lernzielen und Selbsttests,; Verbessern: Transfer zu eigenen Projekten stärken: Wie kann ich mein eigenes Projekt der quantiativen Textanalyse umsetzten? Codes schreiben etc"
+  },
+  {
+    "id": "Teilnehmer-134",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-135",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-136",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 2,
+    "comment": "Gut: Die Struktur und zahlreiche Inhalte um quantitative Studien"
+  },
+  {
+    "id": "Teilnehmer-137",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 3,
+    "comment": "Gut: Neue Perspektiven auf Literaturwissenschaft/Zukunftsorientiertes Arbeiten mit Daten gut aufgearbeitet.; Verbessern: Themenwahl anpassen. Spanische Grippe ist ein Thema mit welchen man wenige Studierende abholt."
+  },
+  {
+    "id": "Teilnehmer-138",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 5,
+    "comment": "Gut: Interaktivität; Verbessern: Mehr Definitionen von einzelnen Begriffen"
+  },
+  {
+    "id": "Teilnehmer-139",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-140",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-141",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 2,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-142",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-143",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-144",
+    "activityId": "A-2026-008",
+    "event": "Daten erzählen: Digitale Fallstudien in den Geisteswissenschaften",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Text 1 komplett (Seminar FU 2026)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-145",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-146",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-147",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-148",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 1,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-149",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-150",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-151",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-152",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-153",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 1,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-154",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-155",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-156",
+    "activityId": "A-2026-001",
+    "event": "Workshop „(Meta-)Daten bei Film, Video und bewegtem Bild“ – Erprobung Bild II (2 Tage)",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 2,
+    "caseStudy": "Workshop Bild 2 (Fragebogen Tag 2)",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-157",
+    "activityId": "A-2026-034",
+    "event": "Interviews mit Zielgruppe: Text I (2), Text III (2); Expertinneninterview Tabelle III (IW)",
+    "caseStudyArea": "Text",
+    "round": 1,
+    "caseStudy": "Interview Text 1",
+    "score": 4,
+    "comment": "Empfehlung v. a. zu Beginn eines neuen Projekts (z. B. Postdoc)"
+  },
+  {
+    "id": "Teilnehmer-158",
+    "activityId": "A-2026-031",
+    "event": "Bild I: ausführliche Interviews mit Promovierenden und Postdocs",
+    "caseStudyArea": "Bewegtes Bild",
+    "round": 1,
+    "caseStudy": "Interview Bild 1",
+    "score": 4,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-159",
+    "activityId": "A-2026-045",
+    "event": "Interviews mit Zielgruppe: Text II (2), Tabelle II (1)",
+    "caseStudyArea": "Text",
+    "round": 2,
+    "caseStudy": "Interview Text 2",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-160",
+    "activityId": "A-2026-034",
+    "event": "Interviews mit Zielgruppe: Text I (2), Text III (2); Expertinneninterview Tabelle III (IW)",
+    "caseStudyArea": "Text",
+    "round": 3,
+    "caseStudy": "Interview Text 3",
+    "score": 5,
+    "comment": null
+  },
+  {
+    "id": "Teilnehmer-161",
+    "activityId": "A-2026-034",
+    "event": "Interviews mit Zielgruppe: Text I (2), Text III (2); Expertinneninterview Tabelle III (IW)",
+    "caseStudyArea": "Text",
+    "round": 3,
+    "caseStudy": "Interview Text 3",
+    "score": 3,
+    "comment": "Für Personen mit Grundprogrammierkenntnissen, für die NLP neu ist"
+  },
+  {
+    "id": "Teilnehmer-162",
+    "activityId": "A-2026-045",
+    "event": "Interviews mit Zielgruppe: Text II (2), Tabelle II (1)",
+    "caseStudyArea": "Tabelle",
+    "round": 2,
+    "caseStudy": "Interview Tabelle 2",
+    "score": null,
+    "comment": "Zwei Szenarien: ohne Anlass 2, bei Interesse an offenen Daten 5"
   }
 ]

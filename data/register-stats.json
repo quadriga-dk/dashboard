@@ -9,22 +9,22 @@
       "totalParticipants: sum of 'Teilnehmende (n)'"
     ]
   },
-  "total": 100,
+  "total": 102,
   "bySection": {
-    "Eigene Veranstaltungen": 25,
-    "Beiträge auf Veranstaltungen Dritter": 75
+    "Eigene Veranstaltungen": 24,
+    "Beiträge auf Veranstaltungen Dritter": 78
   },
   "byYear": {
     "2024": 35,
     "2025": 39,
-    "2026": 26
+    "2026": 28
   },
   "byStatus": {
-    "durchgeführt": 100
+    "durchgeführt": 102
   },
   "byEventType": {
     "Eigene Veranstaltungen": {
-      "Workshop": 10,
+      "Workshop": 9,
       "Kolloquium/Vortragsreihe": 1,
       "Symposium": 1,
       "Festival/Messe": 2,
@@ -35,14 +35,14 @@
       "Medium (Podcast/Bericht)": 1
     },
     "Beiträge auf Veranstaltungen Dritter": {
-      "Konferenz/Tagung": 46,
+      "Konferenz/Tagung": 48,
       "Netzwerk-/Gremientreffen": 6,
       "Kolloquium/Vortragsreihe": 6,
       "Festival/Messe": 3,
       "Workshop": 7,
       "Sonstiges": 1,
       "Medium (Podcast/Bericht)": 1,
-      "Lehrveranstaltung": 3,
+      "Lehrveranstaltung": 4,
       "Hackathon": 1,
       "Podiumsveranstaltung": 1
     }
@@ -50,22 +50,22 @@
   "byFormat": {
     "Eigene Veranstaltungen": {
       "Vortrag": 1,
-      "Organisation": 19,
+      "Organisation": 18,
       "Infostand": 1,
       "Panel/Moderation": 1,
       "Beratung": 2,
       "Medienbeitrag": 1
     },
     "Beiträge auf Veranstaltungen Dritter": {
-      "Poster": 12,
-      "Vortrag": 41,
+      "Poster": 13,
+      "Vortrag": 42,
       "Präsentation mit Demo": 2,
       "Infostand": 3,
       "Panel/Moderation": 4,
       "Medienbeitrag": 1,
       "Workshop": 8,
       "Paper": 1,
-      "Lehreinsatz": 3
+      "Lehreinsatz": 4
     }
   },
   "veranstalter": [
@@ -124,5 +124,5 @@
     "ZB MED",
     "ZeM"
   ],
-  "totalParticipants": 91
+  "totalParticipants": 306
 }
