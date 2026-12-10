@@ -1361,7 +1361,7 @@
   },
   "bild-02": {
     "wordCount": 50752,
-    "openIssues": 2,
+    "openIssues": 0,
     "chapterCounts": [
       {
         "chapter": "intro",
@@ -1753,7 +1753,7 @@
   },
   "bild-04": {
     "wordCount": 57811,
-    "openIssues": 2,
+    "openIssues": 1,
     "chapterCounts": [
       {
         "chapter": "einleitung",
